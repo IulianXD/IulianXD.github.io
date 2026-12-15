@@ -43,6 +43,8 @@ function merge(r){const f=fresh();return{...f,...r,set:{...f.set,...(r.set||{})}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 const dkey=(t=Date.now())=>{const d=new Date(t);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
 const ago=n=>{const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-n);return dkey(d)};
+// "hearts": false in courses.json means unlimited hearts for everyone
+const limited=()=>SITE.hearts!==false&&S.set.hearts;
 const streak=()=>S.last===dkey()||S.last===ago(1)?S.streak:0;
 function regen(){if(S.hearts>=MAXH)return;const n=Math.floor((Date.now()-S.hAt)/REGEN);if(n>0){S.hearts=Math.min(MAXH,S.hearts+n);S.hAt+=n*REGEN;save()}}
 function theme(){const t=S.set.theme;document.documentElement.dataset.theme=t=="auto"?(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light"):t}
@@ -94,7 +96,7 @@ function shell(inner){
   regen();const t=[["trail","map","Trail"],["practice","redo","Practice"],["progress","bars","Progress"],["settings","gear","Settings"]];
   $("#app").innerHTML=`<header class="top"><div class="wrap">
    <button class="course" id="pick" aria-label="Switch course"><span>${esc(C.icon||"📘")}</span><b>${esc(C.title)}</b><span aria-hidden="true">▾</span></button>
-   <span class="stat" aria-label="${streak()} day streak">${ember}${streak()}</span>${S.set.hearts?`<span class="stat" aria-label="${S.hearts} hearts">${heart}${S.hearts}</span>`:""}
+   <span class="stat" aria-label="${streak()} day streak">${ember}${streak()}</span>${limited()?`<span class="stat" aria-label="${S.hearts} hearts">${heart}${S.hearts}</span>`:`<span class="stat" aria-label="Unlimited hearts">${heart}∞</span>`}
   </div></header><main class="wrap">${inner}</main>
   <nav class="nav"><div class="wrap">${t.map(([k,i,n])=>`<button data-v="${k}" ${view==k?'aria-current="page"':""}>${ico(i)}${n}</button>`).join("")}</div></nav>`;
   $$("[data-v]").forEach(b=>b.onclick=()=>{view=b.dataset.v;draw();scrollTo(0,0)});
@@ -132,7 +134,7 @@ function practice(){
   shell(`<div class="stack"><h1>Practice</h1>
   <div class="card stack"><h2>Fix mistakes</h2><p class="mute">${q.length?`${q.length} question${q.length>1?"s":""} ready to review.`:later?`Nothing due now. ${later} will come back later.`:"Questions you miss show up here, then return after 1, 3, 7 and 14 days."}</p><button class="btn" id="fix" ${q.length?"":"disabled"}>Review ${Math.min(q.length,12)||""}</button></div>
   <div class="card stack"><h2>Mixed review</h2><p class="mute">${s.length?"Ten random questions from stops you’ve finished.":"Finish your first stop to open this."}</p><button class="btn" id="mix" ${s.length?"":"disabled"}>Start</button></div>
-  ${S.set.hearts?`<p class="mute">Practice never costs hearts, and each session gives one back. Hearts also refill every 20 minutes.</p>`:""}</div>`);
+  ${limited()?`<p class="mute">Practice never costs hearts, and each session gives one back. Hearts also refill every 20 minutes.</p>`:""}</div>`);
   $("#fix").onclick=()=>play(q.slice(0,12),{mode:"practice",title:"Fix mistakes"});
   $("#mix").onclick=()=>play(shuffle(s).slice(0,10),{mode:"practice",title:"Mixed review"});
 }
@@ -147,7 +149,7 @@ function progress(){
 }
 function settings(){
   const sw=(k,n,h)=>`<div class="row"><div><b>${n}</b><p class="mute">${h}</p></div><button class="sw" role="switch" aria-label="${n}" aria-checked="${!!S.set[k]}" data-s="${k}"></button></div>`;
-  shell(`<div class="stack"><h1>Settings</h1><div class="card">${sw("hearts","Hearts","Limit mistakes in new stops")}${sw("sound","Sound","Short tones for answers")}</div>
+  shell(`<div class="stack"><h1>Settings</h1><div class="card">${SITE.hearts===false?"":sw("hearts","Hearts","Limit mistakes in new stops")}${sw("sound","Sound","Short tones for answers")}</div>
   <div class="card stack"><h2>Theme</h2><div style="display:flex;gap:8px">${["auto","light","dark"].map(t=>`<button class="tile ${S.set.theme==t?"on":""}" style="flex:1;text-align:center" data-t="${t}" aria-pressed="${S.set.theme==t}">${t[0].toUpperCase()+t.slice(1)}</button>`).join("")}</div>
   <h2>Daily goal</h2><div style="display:flex;gap:8px">${[15,30,60,100].map(t=>`<button class="tile ${S.set.goal==t?"on":""}" style="flex:1;text-align:center;padding:10px 4px" data-g="${t}" aria-pressed="${S.set.goal==t}">${t} XP</button>`).join("")}</div></div>
   <div class="card stack"><h2>Your data</h2><p class="mute">Progress saves by itself in this browser, so you can close the page and come back. To continue on another device, send yourself a link.</p><button class="btn" id="mv">Continue on another device</button><button class="btn alt" id="exp">Export progress</button><label class="btn alt" tabindex="0">Import progress<input type="file" id="imp" accept=".json,application/json" hidden></label><button class="btn alt danger" id="rst">Reset progress</button></div>${credit()}</div>`);
@@ -169,7 +171,7 @@ const msg=(t,b="")=>sheet(`<h2>${esc(t)}</h2><p class="mute" style="margin:8px 0
 
 /* ---------- player ---------- */
 function startLesson(l){
-  regen();if(S.set.hearts&&S.hearts<1)return noHearts();
+  regen();if(limited()&&S.hearts<1)return noHearts();
   if(l.check)return play(shuffle(l.unit.lessons.flatMap(quiz)).slice(0,12),{mode:"lesson",title:l.unit.title+" checkpoint",id:l.id});
   play(l.exercises,{mode:"lesson",title:l.title,id:l.id});
 }
@@ -195,7 +197,7 @@ function play(list,o){
   step();
 }
 function head(){const p=Math.round(P.ok/P.total*100),b=$(".play .bar");$("i",b).style.width=p+"%";b.setAttribute("aria-valuenow",p);
-  $("#ph").innerHTML=P.mode=="exam"?`${Math.max(0,3-P.bad)} misses left`:P.mode=="lesson"&&S.set.hearts?heart+S.hearts:""}
+  $("#ph").innerHTML=P.mode=="exam"?`${Math.max(0,3-P.bad)} misses left`:P.mode=="lesson"?heart+(limited()?S.hearts:"∞"):""}
 const NAME={choice:"Choose the answer",multi:"Choose all that apply",tf:"True or false?",type:"Type the answer",bank:"Fill in the blanks",order:"Put these in order",match:"Match the pairs"};
 function step(){
   if(!P.queue.length)return finish();
@@ -218,7 +220,7 @@ function answer(e,r){
     if(prac&&m[e.key]&&!P.again.has(e.key)){const x=m[e.key];x.box++;const d=[1,3,7,14][x.box-1];if(d)x.due=Date.now()+d*DAY;else delete m[e.key]}
   }else{P.bad++;P.run=0;beep(220,165);m[e.key]={box:0,due:Date.now()};P.queue.shift();
     if(P.mode!="exam"){P.queue.push(e);P.again.add(e.key)}else P.ok++;
-    if(P.mode=="lesson"&&S.set.hearts){if(S.hearts>=MAXH)S.hAt=Date.now();S.hearts=Math.max(0,S.hearts-1)}}
+    if(P.mode=="lesson"&&limited()){if(S.hearts>=MAXH)S.hAt=Date.now();S.hearts=Math.max(0,S.hearts-1)}}
   save();head();
   const good=["Correct","Nice work","That’s it","Spot on"],t=r.ok?(P.run>0&&P.run%5==0?P.run+" in a row":good[P.tries%4]):"Not quite";
   $("#ft").className="foot "+(r.ok?"ok":"no");
@@ -226,7 +228,7 @@ function answer(e,r){
   $("#live").textContent=t;
   $("#go").onclick=()=>{
     if(P.mode=="exam"&&P.bad>3)return examFail();
-    if(P.mode=="lesson"&&S.set.hearts&&S.hearts<1&&P.queue.length)return noHearts(step);
+    if(P.mode=="lesson"&&limited()&&S.hearts<1&&P.queue.length)return noHearts(step);
     step()};
   $("#go").focus({preventScroll:true});
 }

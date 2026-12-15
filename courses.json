@@ -1,6 +1,7 @@
 {
  "title": "StudyTrail",
  "author": "IulianXD",
+ "hearts": false,
  "courses": [
   {
    "id": "tehnologia-materialelor",
