@@ -1,0 +1,4814 @@
+{
+ "id": "tehnologia-materialelor",
+ "title": "Tehnologia materialelor",
+ "subtitle": "Metode și procedee tehnologice, cursurile 1-8",
+ "icon": "⚙️",
+ "units": [
+  {
+   "id": "procese",
+   "title": "Procese tehnologice",
+   "summary": "Definiții, flux și clasificări",
+   "notes": [
+    {
+     "title": "Tehnologia",
+     "body": "Știința **aplicativă** care studiază transformarea materiilor prime în produse, în condiții tehnico-economice optime. Din greacă: tehnos = meșteșug, logos = știință.",
+     "src": "Curs 1, p. 2-3"
+    },
+    {
+     "title": "Structura procesului",
+     "body": "Operație → fază de fabricație → proces tehnologic.\n**Flux tehnologic** = succesiunea în timp a operațiilor.\n**Ciclu de fabricație** = timpul de trecere prin toate operațiile.",
+     "src": "Curs 1, p. 4-6"
+    },
+    {
+     "title": "Cele 6 clasificări",
+     "body": "1. tipul transformărilor\n2. tehnica de lucru\n3. natura fenomenelor\n4. desfășurarea în timp\n5. scopul urmărit\n6. nivelul dezvoltării tehnologice",
+     "src": "Curs 1, p. 8-13"
+    },
+    {
+     "title": "Proces de producție",
+     "body": "Suma proceselor **de bază + auxiliare + de deservire**.",
+     "src": "Curs 1, p. 12"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "ce-e-tehnologia",
+     "title": "Ce este tehnologia",
+     "icon": "🔧",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "O știință cu scop practic",
+       "body": "**Tehnologia** studiază cum se transformă materiile prime, materialele și semifabricatele în produse, în condiții tehnico-economice optime.\nCuvântul vine din greacă: tehnos = meșteșug, logos = știință.",
+       "src": "Curs 1, p. 2-3"
+      },
+      {
+       "type": "choice",
+       "q": "Ce fel de știință este tehnologia?",
+       "why": "Urmărește un scop practic bine definit: modul de obținere a produselor necesare societății.",
+       "src": "Curs 1, p. 2",
+       "options": [
+        "Aplicativă",
+        "Teoretică",
+        "Descriptivă",
+        "Exactă"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "match",
+       "q": "Leagă termenul de sens.",
+       "why": "Etimologic, tehnologia este știința referitoare la meșteșuguri.",
+       "src": "Curs 1, p. 3",
+       "pairs": [
+        [
+         "tehnos",
+         "meșteșug"
+        ],
+        [
+         "logos",
+         "știință"
+        ],
+        [
+         "tehnologie",
+         "știința meșteșugurilor"
+        ]
+       ]
+      },
+      {
+       "type": "bank",
+       "q": "Tehnologia studiază transformările materiilor ___ prin procese ___ de lucru.",
+       "why": "Se pleacă de la materii prime, materiale și semifabricate și se ajunge la produse.",
+       "src": "Curs 1, p. 2",
+       "answers": [
+        "prime",
+        "tehnologice"
+       ],
+       "extra": [
+        "finite",
+        "economice"
+       ]
+      },
+      {
+       "type": "tf",
+       "q": "Tehnologia urmărește obținerea produselor indiferent de cost.",
+       "why": "Condițiile trebuie să fie optime și tehnic, și economic.",
+       "src": "Curs 1, p. 2",
+       "answer": false
+      },
+      {
+       "type": "info",
+       "title": "Procesul tehnologic",
+       "body": "Totalitatea operațiilor **concomitente sau ordonate în timp** necesare pentru a obține un produs prin **sinteză, prelucrare sau asamblare**.\nÎn industria extractivă: resurse naturale → extracție → material brut.",
+       "src": "Curs 1, p. 4"
+      },
+      {
+       "type": "multi",
+       "q": "Prin ce căi obține un proces tehnologic un produs?",
+       "why": "Depozitarea și desfacerea nu creează produsul.",
+       "src": "Curs 1, p. 4",
+       "options": [
+        "Sinteză",
+        "Prelucrare",
+        "Asamblare",
+        "Depozitare",
+        "Desfacere"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "order",
+       "q": "Ordonează schema industriei extractive.",
+       "why": "Extracția scoate materialul brut din resursele naturale.",
+       "src": "Curs 1, p. 4",
+       "items": [
+        "Resurse naturale",
+        "Extracție",
+        "Material brut"
+       ]
+      },
+      {
+       "type": "order",
+       "q": "Ordonează stadiile de la fabricația mașinilor și aparatelor.",
+       "why": "Între stadii au loc elaborări, confecționări, tratamente, suprafațări și, la final, asamblarea.",
+       "src": "Curs 1, p. 4",
+       "items": [
+        "Materiale brute",
+        "Materiale fabricate",
+        "Obiecte semifabricate",
+        "Piese",
+        "Ansambluri"
+       ]
+      },
+      {
+       "type": "type",
+       "q": "Cum se numește totalitatea operațiilor necesare pentru obținerea unui produs? (două cuvinte)",
+       "why": "Operațiile pot fi simultane sau ordonate în timp.",
+       "src": "Curs 1, p. 4",
+       "accept": [
+        "proces tehnologic",
+        "procesul tehnologic"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "flux-si-faze",
+     "title": "Flux, faze, operații",
+     "icon": "🔀",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Fluxul tehnologic",
+       "body": "**Fluxul** este succesiunea în timp a operațiilor.\n• **principal**: transformă materia primă în produs finit\n• **secundar (auxiliar)**: prelucrează produsele secundare sau condiționează materia primă",
+       "src": "Curs 1, p. 5"
+      },
+      {
+       "type": "choice",
+       "q": "Purificarea materiei prime înainte de fabricație ține de fluxul...",
+       "why": "Condiționarea materiei prime este rolul fluxului secundar.",
+       "src": "Curs 1, p. 5",
+       "options": [
+        "secundar",
+        "principal",
+        "continuu"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "tf",
+       "q": "Fluxul principal cuprinde transformările materiei prime până la produsul finit.",
+       "why": "E format din fazele principale de fabricație.",
+       "src": "Curs 1, p. 5",
+       "answer": true
+      },
+      {
+       "type": "match",
+       "q": "Leagă noțiunea de definiție.",
+       "why": "Fluxul înseamnă ordine, iar ciclul înseamnă durată.",
+       "src": "Curs 1, p. 5-6",
+       "pairs": [
+        [
+         "Flux tehnologic",
+         "succesiunea operațiilor"
+        ],
+        [
+         "Ciclu de fabricație",
+         "timpul de trecere prin operații"
+        ],
+        [
+         "Fază de fabricație",
+         "grup de operații"
+        ]
+       ]
+      },
+      {
+       "type": "order",
+       "q": "Ordonează de la cel mai mic la cel mai mare.",
+       "why": "Operațiile formează faze, iar fazele formează procesul.",
+       "src": "Curs 1, p. 6",
+       "items": [
+        "Operație",
+        "Fază de fabricație",
+        "Proces tehnologic"
+       ]
+      },
+      {
+       "type": "info",
+       "title": "Schema tehnologică",
+       "body": "Succesiunea aparatelor, instalațiilor și mașinilor corespunzătoare operațiilor. Operației principale îi corespunde un **utilaj principal**, a cărui capacitate stabilește capacitatea întregii instalații.",
+       "src": "Curs 1, p. 7"
+      },
+      {
+       "type": "choice",
+       "q": "Ce stabilește capacitatea de producție a întregii instalații?",
+       "why": "Utilajul principal corespunde operației principale.",
+       "src": "Curs 1, p. 7",
+       "options": [
+        "Capacitatea utilajului principal",
+        "Numărul total de utilaje",
+        "Capacitatea celui mai nou utilaj"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "bank",
+       "q": "Schema tehnologică arată succesiunea ___, iar fluxul tehnologic arată succesiunea ___.",
+       "why": "Schema se referă la utilaje, fluxul la operații.",
+       "src": "Curs 1, p. 5, 7",
+       "answers": [
+        "aparatelor",
+        "operațiilor"
+       ],
+       "extra": [
+        "produselor",
+        "materialelor"
+       ]
+      },
+      {
+       "type": "tf",
+       "q": "O operație nespecifică se întâlnește într-un singur domeniu.",
+       "why": "Nespecifice sunt cele care se regăsesc în mai multe domenii.",
+       "src": "Curs 1, p. 7",
+       "answer": false
+      },
+      {
+       "type": "type",
+       "q": "O piesă trece prin toate operațiile în 6 ore. Cum se numește acest interval? (trei cuvinte)",
+       "why": "Este timpul necesar materiilor pentru a trece prin toate operațiile.",
+       "src": "Curs 1, p. 6",
+       "accept": [
+        "ciclu de fabricatie",
+        "ciclul de fabricatie"
+       ],
+       "show": "ciclu de fabricație"
+      }
+     ]
+    },
+    {
+     "id": "clasificari-1",
+     "title": "Clasificări: cum se lucrează",
+     "icon": "🗂️",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Transformare sau prelucrare",
+       "body": "• **Transformare**: se modifică structura materiei, prin transformări chimice și fizico-chimice.\n• **Prelucrare-asamblare**: structura rămâne, se schimbă forma și/sau dimensiunile.",
+       "src": "Curs 1, p. 8"
+      },
+      {
+       "type": "choice",
+       "q": "Strunjirea unui ax este un proces de...",
+       "why": "Se schimbă forma și dimensiunile, nu structura materiei.",
+       "src": "Curs 1, p. 8",
+       "options": [
+        "prelucrare",
+        "transformare",
+        "deservire"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "tf",
+       "q": "Procesele de prelucrare-asamblare modifică structura materiei.",
+       "why": "Modifică doar forma și/sau dimensiunile ori reunesc părți într-un tot.",
+       "src": "Curs 1, p. 8",
+       "answer": false
+      },
+      {
+       "type": "info",
+       "title": "Alte două criterii",
+       "body": "**După tehnica de lucru**: manuale, mecanizate, automatizate, cibernetizate, robotizate.\n**După natura fenomenelor**: fizice, chimice, biologice, combinate.",
+       "src": "Curs 1, p. 9"
+      },
+      {
+       "type": "multi",
+       "q": "Ce procese intră la „după natura fenomenelor”?",
+       "why": "Manuale și robotizate țin de tehnica de lucru.",
+       "src": "Curs 1, p. 9",
+       "options": [
+        "Fizice",
+        "Chimice",
+        "Biologice",
+        "Manuale",
+        "Robotizate"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "info",
+       "title": "Desfășurarea în timp",
+       "body": "• **Discontinuu**: lucrează pe șarje, se încarcă și se descarcă periodic.\n• **Continuu**: toate stadiile au loc simultan.\n• **Combinat (semicontinuu)**: o parte discontinuă, o parte continuă.\n• **Ciclic**: materiile netransformate sunt recirculate.",
+       "src": "Curs 1, p. 10"
+      },
+      {
+       "type": "match",
+       "q": "Leagă regimul de caracteristica lui.",
+       "why": "Cuvântul-cheie te ajută să recunoști regimul.",
+       "src": "Curs 1, p. 10",
+       "pairs": [
+        [
+         "Discontinuu",
+         "șarje"
+        ],
+        [
+         "Continuu",
+         "stadii simultane"
+        ],
+        [
+         "Ciclic",
+         "recircularea materiei"
+        ],
+        [
+         "Semicontinuu",
+         "instalație mixtă"
+        ]
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Un cuptor se umple, topește metalul, se golește, apoi se umple din nou. Ce regim are?",
+       "why": "Lucrează pe șarje. Ciclic ar însemna recircularea materiei netransformate.",
+       "src": "Curs 1, p. 10",
+       "options": [
+        "Discontinuu",
+        "Continuu",
+        "Ciclic"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "bank",
+       "q": "Cantitatea de materiale cu care se alimentează un proces discontinuu se numește ___.",
+       "why": "După prelucrare șarja se evacuează și operația se repetă.",
+       "src": "Curs 1, p. 10",
+       "answers": [
+        "șarjă"
+       ],
+       "extra": [
+        "fază",
+        "ciclu",
+        "normă"
+       ]
+      },
+      {
+       "type": "multi",
+       "q": "Ce avantaje are regimul continuu?",
+       "why": "Munca manuală și spațiile construite scad.",
+       "src": "Curs 1, p. 11",
+       "options": [
+        "Automatizare completă",
+        "Calitate omogenă",
+        "Utilaje mai compacte",
+        "Mai multă muncă manuală",
+        "Spații mai mari"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "type",
+       "q": "Materia primă netransformată la o trecere este reintrodusă în instalație. Ce fel de proces este?",
+       "why": "Se recirculă împreună cu o cantitate de materie primă proaspătă.",
+       "src": "Curs 1, p. 10",
+       "accept": [
+        "ciclic",
+        "proces ciclic"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "clasificari-2",
+     "title": "Clasificări: scop și maturitate",
+     "icon": "🌱",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "După scopul urmărit",
+       "body": "• **De bază**: transformă materia primă în produs finit.\n• **Auxiliare**: asigură condițiile optime, fără să participe direct la transformare.\n• **De deservire**: transport, întreținere, control.\nToate trei formează **procesul de producție**.",
+       "src": "Curs 1, p. 12"
+      },
+      {
+       "type": "choice",
+       "q": "Transportul materiei prime este un proces...",
+       "why": "Transportul, întreținerea și controlul calității deservesc celelalte procese.",
+       "src": "Curs 1, p. 12",
+       "options": [
+        "de deservire",
+        "de bază",
+        "auxiliar"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "bank",
+       "q": "Proces de producție = procese de ___ + auxiliare + de ___.",
+       "why": "Suma lor concură la obținerea produsului finit.",
+       "src": "Curs 1, p. 12",
+       "answers": [
+        "bază",
+        "deservire"
+       ],
+       "extra": [
+        "control",
+        "vânzare"
+       ]
+      },
+      {
+       "type": "tf",
+       "q": "Procesele auxiliare transformă direct materia primă în produs finit.",
+       "why": "Ele doar asigură condițiile optime pentru procesele de bază.",
+       "src": "Curs 1, p. 12",
+       "answer": false
+      },
+      {
+       "type": "info",
+       "title": "După nivelul dezvoltării",
+       "body": "**Emergente**: recente, riscante. **Evolutive**: performante, profitabile, cele mai căutate. **Mature**: cunoscute, susțin financiar firma. **În declin**: coexistă cu altele mai bune. **Depășite**: calitate scăzută, costuri mari.",
+       "src": "Curs 1, p. 13"
+      },
+      {
+       "type": "match",
+       "q": "Leagă tehnologia de descriere.",
+       "why": "Doar cele emergente sunt încă nedovedite pe piață.",
+       "src": "Curs 1, p. 13",
+       "pairs": [
+        [
+         "Emergentă",
+         "viabilitate nedovedită"
+        ],
+        [
+         "Evolutivă",
+         "interes maxim pe piață"
+        ],
+        [
+         "Matură",
+         "„zestrea” întreprinderii"
+        ],
+        [
+         "Depășită",
+         "calitate scăzută"
+        ]
+       ]
+      },
+      {
+       "type": "order",
+       "q": "Ordonează nivelurile, de la cel mai nou la cel mai vechi.",
+       "why": "Este ordinea din curs.",
+       "src": "Curs 1, p. 13",
+       "items": [
+        "Emergente",
+        "Evolutive",
+        "Mature",
+        "În declin",
+        "Depășite"
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "O firmă se susține financiar dintr-o tehnologie aplicată de mulți ani, cu rezultate bune. Ce fel de tehnologie este?",
+       "why": "Tehnologiile mature sunt cunoscute și aplicate de mulți ani.",
+       "src": "Curs 1, p. 13",
+       "options": [
+        "Matură",
+        "Evolutivă",
+        "În declin"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "tf",
+       "q": "Tehnologiile emergente comportă riscuri și pot fi neprofitabile.",
+       "why": "Reprezintă totuși o rezervă tehnologică ce poate fi perfecționată.",
+       "src": "Curs 1, p. 13",
+       "answer": true
+      },
+      {
+       "type": "type",
+       "q": "Ce fel de tehnologie coexistă cu altele concurente, mai performante, și trebuie înlocuită? „Tehnologie în ...”",
+       "why": "Performanțele reduse impun înlocuirea ei.",
+       "src": "Curs 1, p. 13",
+       "accept": [
+        "declin",
+        "in declin"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indicatori",
+   "title": "Produse și indicatori",
+   "summary": "Consumuri, randamente, utilizare",
+   "notes": [
+    {
+     "title": "Consumuri specifice",
+     "body": "$C^t_{sp}\\le C^n_{sp}\\le C^p_{sp}$\nnormă = teoretic + pierderi tehnologice\npractic = normă + pierderi totale, pe unitate de produs\n$$U=\\frac{C^t_{sp}}{C^p_{sp}}\\cdot100\\ (\\%)$$",
+     "src": "Curs 2, p. 7-9"
+    },
+    {
+     "title": "Randamente",
+     "body": "$$\\eta=\\frac{m_p}{m_t}\\cdot100\\qquad \\eta=\\frac{E_u}{E_c}\\cdot100$$ $$\\eta_t=\\prod_{i=1}^{n}\\eta_i$$\nÎnmulțește randamentele ca fracții, nu ca procente.",
+     "src": "Curs 2, p. 10-11"
+    },
+    {
+     "title": "Utilizare intensivă",
+     "body": "$$C_p=\\frac{P}{T_a}\\qquad U=\\frac{P_{\\text{reală}}}{T_a\\cdot C_p}\\cdot100$$ $$P_{sp}=\\frac{C_p}{K_i}$$",
+     "src": "Curs 2, p. 13-14"
+    },
+    {
+     "title": "Utilizare extensivă",
+     "body": "$$I_{ue}=\\frac{T_a}{T_{cal}}\\cdot100\\qquad T_{in}=T_{cal}-T_a$$ $$K_{in}=\\frac{T_{cal}-T_a}{T_{cal}}\\cdot100$$",
+     "src": "Curs 2, p. 15"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "tipuri-produse",
+     "title": "Produse și rebuturi",
+     "icon": "📦",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Produse principale și secundare",
+       "body": "• **Principale**: obiectivul procesului tehnologic.\n• **Secundare**: rezultă inevitabil, fără să fie un obiectiv.\nProdusele secundare care nu se pot folosi sub nicio formă se numesc **reziduuri**.",
+       "src": "Curs 2, p. 1-2"
+      },
+      {
+       "type": "choice",
+       "q": "Zgura apare inevitabil la elaborarea fontei și poate fi valorificată. Ce este?",
+       "why": "Rezultă inevitabil, fără a fi scopul procesului. Rebutul este un produs finit neconform.",
+       "src": "Curs 2, p. 1-3",
+       "options": [
+        "Produs secundar",
+        "Produs principal",
+        "Rebut"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "tf",
+       "q": "Orice produs secundar este reziduu.",
+       "why": "Doar cele care nu se pot utiliza sub nicio formă.",
+       "src": "Curs 2, p. 2",
+       "answer": false
+      },
+      {
+       "type": "multi",
+       "q": "De ce se valorifică produsele secundare?",
+       "why": "Pot fi și o rezervă internă de materiale.",
+       "src": "Curs 2, p. 1",
+       "options": [
+        "Eficiență economică",
+        "Pierderi minime de substanțe utile",
+        "Costuri mai mici",
+        "Creșterea cantității de rebuturi"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "info",
+       "title": "După stadiul de prelucrare",
+       "body": "• **Brute**: nu se pot folosi ca atare.\n• **Semifabricate**: ies din etape intermediare.\n• **Finite**: ies din ultima etapă și corespund normelor.\nUn produs finit neconform este **rebut**, recuperabil sau nerecuperabil.",
+       "src": "Curs 2, p. 2-3"
+      },
+      {
+       "type": "match",
+       "q": "Leagă produsul de descriere.",
+       "why": "Semifabricatul poate fi materie primă pentru altă fabricație.",
+       "src": "Curs 2, p. 2-3",
+       "pairs": [
+        [
+         "Brut",
+         "necesită condiționare"
+        ],
+        [
+         "Semifabricat",
+         "etapă intermediară"
+        ],
+        [
+         "Finit",
+         "ultima etapă"
+        ],
+        [
+         "Rebut",
+         "nu respectă calitatea"
+        ]
+       ]
+      },
+      {
+       "type": "order",
+       "q": "Ordonează după stadiul de prelucrare.",
+       "why": "Prelucrarea crește de la brut la finit.",
+       "src": "Curs 2, p. 2",
+       "items": [
+        "Produs brut",
+        "Produs semifabricat",
+        "Produs finit"
+       ]
+      },
+      {
+       "type": "bank",
+       "q": "Condițiile de calitate sunt stabilite în standarde, norme ___ și caiete de ___.",
+       "why": "Produsele finite trebuie să respecte aceste norme.",
+       "src": "Curs 2, p. 3",
+       "answers": [
+        "interne",
+        "sarcini"
+       ],
+       "extra": [
+        "externe",
+        "studiu"
+       ]
+      },
+      {
+       "type": "tf",
+       "q": "Rebuturile nerecuperabile sunt o pierdere reală de materie primă.",
+       "why": "Cele recuperabile pot fi remediate.",
+       "src": "Curs 2, p. 3",
+       "answer": true
+      },
+      {
+       "type": "type",
+       "q": "O tablă laminată devine materie primă pentru caroserii. Ce fel de produs este tabla?",
+       "why": "Semifabricatele pot fi folosite într-o altă etapă sau fabricație.",
+       "src": "Curs 2, p. 2",
+       "accept": [
+        "semifabricat",
+        "produs semifabricat"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "consumuri",
+     "title": "Consumuri specifice",
+     "icon": "⚖️",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Consumul specific",
+       "body": "Cantitatea de materii prime, materiale, combustibil sau energie folosită pentru **o unitate de produs**:\n$$C_{sp}=\\frac{\\text{tone minereu}}{\\text{tone fontă}}$$",
+       "src": "Curs 2, p. 5"
+      },
+      {
+       "type": "type",
+       "q": "Din 36 t de minereu se obțin 20 t de fontă. Calculează consumul specific (t/t).",
+       "why": "$36/20=1{,}8$ tone de minereu pentru o tonă de fontă.",
+       "src": "Curs 2, p. 5",
+       "accept": [
+        "1.8"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "1,8"
+      },
+      {
+       "type": "choice",
+       "q": "Ce unitate poate avea consumul specific energetic la oțelul electric?",
+       "why": "Energia consumată se raportează la unitatea de produs.",
+       "src": "Curs 2, p. 6",
+       "options": [
+        "kWh / tonă",
+        "tonă / kWh",
+        "kWh · tonă"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "info",
+       "title": "Cele trei consumuri",
+       "body": "• **Teoretic (net)**: minimul, fără pierderi, din calcule stoechiometrice sau geometrice.\n• **Norma de consum**: maximul admis = teoretic + pierderi tehnologice.\n• **Practic (real)**: valoarea din producție = normă + pierderi totale.\n$$C^t_{sp}\\le C^n_{sp}\\le C^p_{sp}$$",
+       "src": "Curs 2, p. 7-9"
+      },
+      {
+       "type": "order",
+       "q": "Ordonează consumurile specifice crescător.",
+       "why": "Fiecare adaugă pierderi față de cel dinainte.",
+       "src": "Curs 2, p. 9",
+       "items": [
+        "Teoretic",
+        "Norma de consum",
+        "Practic"
+       ]
+      },
+      {
+       "type": "match",
+       "q": "Leagă fiecare consum de definiție.",
+       "why": "Norma este o limită, iar consumul practic este ce s-a întâmplat.",
+       "src": "Curs 2, p. 7-9",
+       "pairs": [
+        [
+         "Teoretic",
+         "minim, fără pierderi"
+        ],
+        [
+         "Normă",
+         "limita maximă admisă"
+        ],
+        [
+         "Practic",
+         "valoarea reală"
+        ]
+       ]
+      },
+      {
+       "type": "type",
+       "q": "Consumul teoretic este 4 kg/buc, iar pierderile tehnologice 0,5 kg/buc. Cât este norma de consum (kg/buc)?",
+       "why": "$4+0{,}5=4{,}5$ kg pe bucată.",
+       "src": "Curs 2, p. 8",
+       "accept": [
+        "4.5"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "4,5"
+      },
+      {
+       "type": "tf",
+       "q": "Consumul teoretic include pierderile de fabricație.",
+       "why": "La calculul lui nu se iau în considerare pierderile, toleranța mașinilor sau gradul de transformare.",
+       "src": "Curs 2, p. 7",
+       "answer": false
+      },
+      {
+       "type": "info",
+       "title": "Gradul de utilizare",
+       "body": "Raportul dintre consumul teoretic și cel practic:\n$$U=\\frac{C^t_{sp}}{C^p_{sp}}\\cdot100\\ (\\%)$$",
+       "src": "Curs 2, p. 9"
+      },
+      {
+       "type": "type",
+       "q": "Consumul teoretic este 4 kg/buc, iar cel practic 5 kg/buc. Cât este gradul de utilizare, în %?",
+       "why": "$\\frac{4}{5}\\cdot100=80\\%$. Dacă ți-a dat 125, ai inversat raportul.",
+       "src": "Curs 2, p. 9",
+       "accept": [
+        "80"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "80"
+      },
+      {
+       "type": "multi",
+       "q": "Ce influențează consumul specific practic?",
+       "why": "Contează și factorii aleatori, cum sunt pierderile la transport și depozitare.",
+       "src": "Curs 2, p. 9",
+       "options": [
+        "Calitatea materiilor prime",
+        "Calificarea forței de muncă",
+        "Nivelul tehnic al instalației",
+        "Prețul de vânzare"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "id": "randamente",
+     "title": "Randamente",
+     "icon": "📈",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Randamentul în produs",
+       "body": "Arată cât de bine este folosită materia primă:\n$$\\eta=\\frac{m_p}{m_t}\\cdot100\\ (\\%)$$\n$m_p$ = masa obținută practic, $m_t$ = masa teoretică.",
+       "src": "Curs 2, p. 10"
+      },
+      {
+       "type": "type",
+       "q": "Se obțin 450 kg de produs din 500 kg posibile teoretic. Cât este randamentul, în %?",
+       "why": "$\\frac{450}{500}\\cdot100=90\\%$",
+       "src": "Curs 2, p. 10",
+       "accept": [
+        "90"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "90"
+      },
+      {
+       "type": "tf",
+       "q": "În practică, din cauza pierderilor, randamentul este sub 100%.",
+       "why": "Cu cât se apropie de 100%, cu atât procesul este mai perfecționat.",
+       "src": "Curs 2, p. 10",
+       "answer": true
+      },
+      {
+       "type": "choice",
+       "q": "Randamentul crește. Ce se întâmplă cu costul produsului finit?",
+       "why": "Scade consumul de materii prime, deci și costul.",
+       "src": "Curs 2, p. 10",
+       "options": [
+        "Scade",
+        "Crește",
+        "Rămâne la fel"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "info",
+       "title": "Energie și procese cu mai multe faze",
+       "body": "Energetic: $\\eta=\\frac{E_u}{E_c}\\cdot100$ (energie utilă / consumată).\nMai multe faze: randamentele se **înmulțesc**:\n$$\\eta_t=\\prod_{i=1}^{n}\\eta_i$$",
+       "src": "Curs 2, p. 11"
+      },
+      {
+       "type": "type",
+       "q": "O instalație consumă 800 kWh și produce 600 kWh utili. Cât este randamentul, în %?",
+       "why": "$\\frac{600}{800}\\cdot100=75\\%$",
+       "src": "Curs 2, p. 11",
+       "accept": [
+        "75"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "75"
+      },
+      {
+       "type": "choice",
+       "q": "Un proces are două faze, cu randamente de 90% și 80%. Cât este randamentul total?",
+       "why": "$0{,}9\\cdot0{,}8=0{,}72$. 85% ar fi media, dar randamentele se înmulțesc.",
+       "src": "Curs 2, p. 11",
+       "options": [
+        "72%",
+        "85%",
+        "170%"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "bank",
+       "q": "Randamentul total este ___ randamentelor fazelor și este cel mult egal cu cel mai ___ dintre ele.",
+       "why": "Înmulțind numere subunitare, rezultatul nu poate depăși niciunul dintre ele.",
+       "src": "Curs 2, p. 11",
+       "answers": [
+        "produsul",
+        "mic"
+       ],
+       "extra": [
+        "suma",
+        "mare",
+        "media"
+       ]
+      },
+      {
+       "type": "type",
+       "q": "Trei faze au randamente de 50%, 80% și 90%. Cât este randamentul total, în %?",
+       "why": "$0{,}5\\cdot0{,}8\\cdot0{,}9=0{,}36$, adică 36%.",
+       "src": "Curs 2, p. 11",
+       "accept": [
+        "36"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "36"
+      },
+      {
+       "type": "type",
+       "q": "Randamentul este 80%, iar masa teoretică 250 kg. Câte kg se obțin practic?",
+       "why": "$m_p=\\eta\\cdot m_t=0{,}8\\cdot250=200$ kg",
+       "src": "Curs 2, p. 10",
+       "accept": [
+        "200"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "200"
+      }
+     ]
+    },
+    {
+     "id": "utilizare-intensiva",
+     "title": "Utilizare intensivă",
+     "icon": "🏭",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Intensiv sau extensiv",
+       "body": "• **Intensiv**: cât de bine se folosește capacitatea utilajului.\n• **Extensiv**: cât timp a funcționat utilajul.\n\n**Capacitatea de producție** este producția maximă, în condiții optime:\n$$C_p=\\frac{P}{T_a}$$",
+       "src": "Curs 2, p. 12-13"
+      },
+      {
+       "type": "choice",
+       "q": "Care indicator arată cât timp a funcționat un utilaj?",
+       "why": "Extensiv = timp, intensiv = capacitate.",
+       "src": "Curs 2, p. 12, 15",
+       "options": [
+        "Extensiv",
+        "Intensiv",
+        "De consum"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "type",
+       "q": "Un utilaj produce cel mult 1200 de piese în 8 ore. Cât este capacitatea lui, în piese/oră?",
+       "why": "$C_p=1200/8=150$",
+       "src": "Curs 2, p. 13",
+       "accept": [
+        "150"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "150"
+      },
+      {
+       "type": "tf",
+       "q": "Capacitatea de producție crește, de obicei, cu dimensiunea utilajului și cu viteza procesului.",
+       "why": "Așa se întâmplă în majoritatea cazurilor.",
+       "src": "Curs 2, p. 13",
+       "answer": true
+      },
+      {
+       "type": "info",
+       "title": "Gradul de utilizare și producția specifică",
+       "body": "$$U=\\frac{P_{\\text{reală}}}{T_a\\cdot C_p}\\cdot100\\ (\\%)$$ $$P_{sp}=\\frac{C_p}{K_i}=\\frac{P}{T_a\\cdot K_i}$$\n$K_i$ este o caracteristică a utilajului, de exemplu numărul de mașini care fac aceeași operație.",
+       "src": "Curs 2, p. 14"
+      },
+      {
+       "type": "type",
+       "q": "Un utilaj are $C_p=150$ piese/oră și produce 900 de piese în 8 ore. Cât este gradul de utilizare, în %?",
+       "why": "Ar fi putut produce $8\\cdot150=1200$. $\\frac{900}{1200}\\cdot100=75\\%$",
+       "src": "Curs 2, p. 14",
+       "accept": [
+        "75"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "75"
+      },
+      {
+       "type": "choice",
+       "q": "Ce reprezintă produsul $T_a\\cdot C_p$?",
+       "why": "Capacitatea pe oră înmulțită cu orele de activitate.",
+       "src": "Curs 2, p. 14",
+       "options": [
+        "Producția maximă posibilă",
+        "Producția reală",
+        "Timpul de inactivitate"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "type",
+       "q": "O secție cu 5 mașini identice are $C_p=400$ piese/oră. Cât este producția specifică pe mașină?",
+       "why": "$P_{sp}=C_p/K_i=400/5=80$",
+       "src": "Curs 2, p. 14",
+       "accept": [
+        "80"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "80"
+      },
+      {
+       "type": "multi",
+       "q": "Cum se îmbunătățește utilizarea intensivă?",
+       "why": "Timpul ține de utilizarea extensivă.",
+       "src": "Curs 2, p. 13",
+       "options": [
+        "Procedee avansate",
+        "Automatizare",
+        "Control riguros al producției",
+        "Mărirea timpului calendaristic"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "bank",
+       "q": "Producția specifică raportează capacitatea la o caracteristică ___ a utilajului.",
+       "why": "Este notată $K_i$.",
+       "src": "Curs 2, p. 14",
+       "answers": [
+        "constructivă"
+       ],
+       "extra": [
+        "economică",
+        "estetică"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "utilizare-extensiva",
+     "title": "Utilizare extensivă",
+     "icon": "⏱️",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Timpul de lucru",
+       "body": "$T_a$ = timpul de activitate, $T_{cal}$ = timpul calendaristic.\n$$I_{ue}=\\frac{T_a}{T_{cal}}\\cdot100$$ $$T_{in}=T_{cal}-T_a$$ $$K_{in}=\\frac{T_{cal}-T_a}{T_{cal}}\\cdot100$$",
+       "src": "Curs 2, p. 15"
+      },
+      {
+       "type": "type",
+       "q": "Un utilaj a lucrat 18 ore dintr-o zi de 24. Cât este indicele de utilizare extensivă, în %?",
+       "why": "$\\frac{18}{24}\\cdot100=75\\%$",
+       "src": "Curs 2, p. 15",
+       "accept": [
+        "75"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "75"
+      },
+      {
+       "type": "type",
+       "q": "Un utilaj a lucrat 18 ore dintr-o zi de 24. Cât este timpul de inactivitate, în ore?",
+       "why": "$T_{in}=24-18=6$ h",
+       "src": "Curs 2, p. 15",
+       "accept": [
+        "6"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "6"
+      },
+      {
+       "type": "choice",
+       "q": "Dacă $I_{ue}=75\\%$, cât este $K_{in}$?",
+       "why": "Cei doi indici se completează până la 100%.",
+       "src": "Curs 2, p. 15",
+       "options": [
+        "25%",
+        "75%",
+        "50%"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "match",
+       "q": "Leagă simbolul de semnificație.",
+       "why": "T este un timp, iar K este un raport procentual.",
+       "src": "Curs 2, p. 15",
+       "pairs": [
+        [
+         "$T_a$",
+         "timp de activitate"
+        ],
+        [
+         "$T_{cal}$",
+         "timp calendaristic"
+        ],
+        [
+         "$T_{in}$",
+         "timp de inactivitate"
+        ],
+        [
+         "$K_{in}$",
+         "indice de inactivitate"
+        ]
+       ]
+      },
+      {
+       "type": "bank",
+       "q": "Indicele de inactivitate raportează timpul de ___ la timpul ___.",
+       "why": "La numitor este mereu timpul calendaristic.",
+       "src": "Curs 2, p. 15",
+       "answers": [
+        "inactivitate",
+        "calendaristic"
+       ],
+       "extra": [
+        "activitate",
+        "tehnologic"
+       ]
+      },
+      {
+       "type": "tf",
+       "q": "$I_{ue}+K_{in}=100\\%$",
+       "why": "$\\frac{T_a}{T_{cal}}+\\frac{T_{cal}-T_a}{T_{cal}}=1$",
+       "src": "Curs 2, p. 15",
+       "answer": true
+      },
+      {
+       "type": "type",
+       "q": "Într-o lună de 720 de ore, un utilaj stă 180. Cât este indicele de inactivitate, în %?",
+       "why": "$\\frac{180}{720}\\cdot100=25\\%$",
+       "src": "Curs 2, p. 15",
+       "accept": [
+        "25"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "25"
+      },
+      {
+       "type": "match",
+       "q": "Recapitulare: ce fel de indicator este?",
+       "why": "Indicatorii tehnico-economici sunt de consum, de utilizare și de calitate.",
+       "src": "Curs 2, p. 4, 12",
+       "pairs": [
+        [
+         "Randamentul",
+         "de consum"
+        ],
+        [
+         "$I_{ue}$",
+         "de utilizare extensivă"
+        ],
+        [
+         "Gradul de utilizare a $C_p$",
+         "de utilizare intensivă"
+        ]
+       ]
+      },
+      {
+       "type": "type",
+       "q": "Un utilaj are indicele de utilizare extensivă 60% într-o săptămână de 168 h. Câte ore a lucrat?",
+       "why": "$T_a=0{,}6\\cdot168=100{,}8$ h",
+       "src": "Curs 2, p. 15",
+       "accept": [
+        "100.8"
+       ],
+       "numeric": true,
+       "tolerance": 0.05,
+       "show": "100,8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "calitate",
+   "title": "Calitatea produselor",
+   "summary": "Indicatori, spirala și triunghiul calității",
+   "notes": [
+    {
+     "title": "Definiție",
+     "body": "Ansamblul de proprietăți și caracteristici care permit unui produs sau serviciu să satisfacă nevoile **explicite sau implicite** ale utilizatorilor (ISO 9000).",
+     "src": "Curs 3, p. 1"
+    },
+    {
+     "title": "Formule",
+     "body": "Indice global: $Q=\\sum k_iP_i$\nPondere: $P_i=F\\frac{N_i}{\\sum N_i}$\nConcordanță: $Q_c=\\frac1n\\sum Z_iP_i$\nReferință: $Q_r=\\sum\\frac{C_i}{C'_i}P_i$",
+     "src": "Curs 3, p. 6-9"
+    },
+    {
+     "title": "Piramida indicatorilor",
+     "body": "Bază: simpli, analitici.\nMijloc: sintetici.\nVârf: complex, integral.",
+     "src": "Curs 3, p. 4"
+    },
+    {
+     "title": "Etape",
+     "body": "Proiectare (ponderea cea mai mare) → fabricație („zero defecte”) → utilizare („service”).",
+     "src": "Curs 3, p. 13-17"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "ce-e-calitatea",
+     "title": "Ce este calitatea",
+     "icon": "⭐",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Definiția calității",
+       "body": "Măsura în care produsul realizează funcțiile pentru care a fost conceput.\nISO 9000: proprietățile și caracteristicile care îi permit să satisfacă nevoile **explicite sau implicite** ale utilizatorilor.",
+       "src": "Curs 3, p. 1"
+      },
+      {
+       "type": "bank",
+       "q": "Calitatea satisface nevoile ___ sau ___ ale utilizatorilor.",
+       "why": "Formularea este din ISO 9000.",
+       "src": "Curs 3, p. 1",
+       "answers": [
+        "explicite",
+        "implicite"
+       ],
+       "extra": [
+        "economice",
+        "viitoare"
+       ]
+      },
+      {
+       "type": "tf",
+       "q": "Calitatea are un caracter static.",
+       "why": "Are un caracter dinamic: se schimbă odată cu progresul tehnic și științific.",
+       "src": "Curs 3, p. 3, 12",
+       "answer": false
+      },
+      {
+       "type": "info",
+       "title": "Tipuri de indicatori",
+       "body": "• **Simpli**: o singură caracteristică\n• **Complecși**: mai multe caracteristici sau întregul produs\n• **De bază**: termen de comparație\n• **Efectivi**: date din exploatare",
+       "src": "Curs 3, p. 1"
+      },
+      {
+       "type": "match",
+       "q": "Leagă indicatorul de descriere.",
+       "why": "Criteriul este la ce se referă sau de unde provine.",
+       "src": "Curs 3, p. 1",
+       "pairs": [
+        [
+         "Simplu",
+         "o caracteristică"
+        ],
+        [
+         "Complex",
+         "întregul produs"
+        ],
+        [
+         "De bază",
+         "termen de comparație"
+        ],
+        [
+         "Efectiv",
+         "date din exploatare"
+        ]
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Consumul măsurat la o mașină după un an de folosire este un indicator...",
+       "why": "Provine din datele de exploatare.",
+       "src": "Curs 3, p. 1",
+       "options": [
+        "efectiv",
+        "de bază",
+        "complex"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "info",
+       "title": "Piramida indicatorilor",
+       "body": "**I, baza**: mulți indicatori simpli, analitici.\n**II**: mai puțini, sintetici.\n**III, vârful**: indicatorul complex, integral, pentru calitatea totală.",
+       "src": "Curs 3, p. 4"
+      },
+      {
+       "type": "order",
+       "q": "Ordonează piramida, de la bază la vârf.",
+       "why": "Spre vârf, indicatorii sunt tot mai puțini și mai cuprinzători.",
+       "src": "Curs 3, p. 4",
+       "items": [
+        "Indicatori analitici",
+        "Indicatori sintetici",
+        "Indicator integral"
+       ]
+      },
+      {
+       "type": "match",
+       "q": "Leagă caracteristica de categorie.",
+       "why": "A cincea categorie este fiabilitatea.",
+       "src": "Curs 3, p. 10",
+       "pairs": [
+        [
+         "Parametrii de lucru",
+         "tehnică"
+        ],
+        [
+         "Termenul de garanție",
+         "economică"
+        ],
+        [
+         "Culoarea",
+         "estetică"
+        ],
+        [
+         "Ușurința de întreținere",
+         "mentenabilitate"
+        ]
+       ]
+      },
+      {
+       "type": "multi",
+       "q": "Unde sunt prevăzute condițiile de calitate ale unui produs?",
+       "why": "Sunt aceleași trei documente de la produsele finite.",
+       "src": "Curs 3, p. 3",
+       "options": [
+        "Standarde",
+        "Norme interne",
+        "Caiete de sarcini",
+        "Facturi"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "type",
+       "q": "Cum se numește caracteristica ce exprimă ușurința de întreținere a unui produs?",
+       "why": "Nu o confunda cu fiabilitatea, care este o caracteristică separată.",
+       "src": "Curs 3, p. 10",
+       "accept": [
+        "mentenabilitate",
+        "mentenabilitatea"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "formulele-calitatii",
+     "title": "Formulele calității",
+     "icon": "🧮",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Indicele global de calitate",
+       "body": "Caracteristicile se notează, notele se aduc la o **scală unică**, apoi se corectează cu ponderi:\n$$Q=\\sum_{i=1}^{n}k_iP_i$$\n$k_i$ = indicele caracteristicii, $P_i$ = ponderea ei.",
+       "src": "Curs 3, p. 5-6"
+      },
+      {
+       "type": "order",
+       "q": "Ordonează pașii pentru evaluarea calității.",
+       "why": "Fără scală unică, notele nu se pot însuma.",
+       "src": "Curs 3, p. 5",
+       "items": [
+        "Se listează și se notează caracteristicile",
+        "Notele se convertesc într-o scală unică",
+        "Se aplică ponderile și se însumează"
+       ]
+      },
+      {
+       "type": "type",
+       "q": "Un produs are $k_1=8,\\ P_1=0{,}5$ și $k_2=6,\\ P_2=0{,}5$. Cât este $Q$?",
+       "why": "$8\\cdot0{,}5+6\\cdot0{,}5=7$",
+       "src": "Curs 3, p. 6",
+       "accept": [
+        "7"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "7"
+      },
+      {
+       "type": "tf",
+       "q": "Toate caracteristicile au aceeași importanță în definirea calității.",
+       "why": "De aceea fiecare este corectată cu un coeficient de pondere.",
+       "src": "Curs 3, p. 5",
+       "answer": false
+      },
+      {
+       "type": "info",
+       "title": "Cum se află ponderile",
+       "body": "Fiecare caracteristică primește o notă de importanță $N_i$, de exemplu de la 10 la 1:\n$$P_i=F\\cdot\\frac{N_i}{\\sum N_i}$$\n$F$ este factorul de proporționalitate.",
+       "src": "Curs 3, p. 7"
+      },
+      {
+       "type": "type",
+       "q": "Notele de importanță sunt 10, 6 și 4, iar $F=1$. Cât este ponderea primei caracteristici?",
+       "why": "$\\frac{10}{10+6+4}=0{,}5$",
+       "src": "Curs 3, p. 7",
+       "accept": [
+        "0.5"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "0,5"
+      },
+      {
+       "type": "info",
+       "title": "Concordanță și referință",
+       "body": "**Concordanța** arată cât corespunde produsul funcțiilor sale: $Q_c=\\frac1n\\sum Z_iP_i$\n**Indicele de referință** compară două produse similare: $Q_r=\\sum\\frac{C_i}{C'_i}P_i$",
+       "src": "Curs 3, p. 8-9"
+      },
+      {
+       "type": "match",
+       "q": "Leagă formula de indicator.",
+       "why": "Raportul $C_i/C'_i$ trădează comparația dintre două produse.",
+       "src": "Curs 3, p. 6-9",
+       "pairs": [
+        [
+         "$\\sum k_iP_i$",
+         "indice global"
+        ],
+        [
+         "$\\frac1n\\sum Z_iP_i$",
+         "concordanță"
+        ],
+        [
+         "$\\sum\\frac{C_i}{C'_i}P_i$",
+         "referință"
+        ]
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Vrei să compari obiectiv două telefoane cu funcții similare. Ce indicator folosești?",
+       "why": "Raportează valorile aceleiași caracteristici la cele două produse.",
+       "src": "Curs 3, p. 9",
+       "options": [
+        "Indicele de referință",
+        "Indicatorul de concordanță",
+        "Indicatorul analitic"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "type",
+       "q": "Două produse: $C_1/C'_1=1{,}2$ cu $P_1=0{,}5$ și $C_2/C'_2=0{,}8$ cu $P_2=0{,}5$. Cât este $Q_r$?",
+       "why": "$1{,}2\\cdot0{,}5+0{,}8\\cdot0{,}5=1$",
+       "src": "Curs 3, p. 9",
+       "accept": [
+        "1"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "1"
+      },
+      {
+       "type": "type",
+       "q": "Pentru $n=2$: $Z_1P_1=6$ și $Z_2P_2=4$. Cât este $Q_c$?",
+       "why": "$\\frac12(6+4)=5$. Nu uita factorul $\\frac1n$.",
+       "src": "Curs 3, p. 8",
+       "accept": [
+        "5"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "5"
+      }
+     ]
+    },
+    {
+     "id": "spirala-si-proiectarea",
+     "title": "Spirala și proiectarea",
+     "icon": "🌀",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Spirala calității",
+       "body": "Calitatea se realizează printr-un proces ciclic la care participă toată firma, de la studiul de marketing la service. Ciclul se reia mereu de la un nivel superior de informație.",
+       "src": "Curs 3, p. 12-13",
+       "img": "spirala.png",
+       "alt": "Spirala calității: etapele de la studiul de marketing la asistență tehnică, așezate în cerc"
+      },
+      {
+       "type": "order",
+       "q": "Ordonează câteva etape din spirala calității.",
+       "why": "După desfacere urmează asistența tehnică, apoi ciclul se reia.",
+       "src": "Curs 3, p. 13",
+       "items": [
+        "Studiul de marketing",
+        "Proiectarea și execuția prototipului",
+        "Procesul de fabricație",
+        "Controlul final",
+        "Desfacerea"
+       ]
+      },
+      {
+       "type": "tf",
+       "q": "Calitatea este responsabilitatea exclusivă a controlului final.",
+       "why": "La realizarea ei participă toate componentele firmei.",
+       "src": "Curs 3, p. 12",
+       "answer": false
+      },
+      {
+       "type": "info",
+       "title": "Costul calității",
+       "body": "Costul de producție crește **exponențial** cu sporirea calității: aproape de 100%, fiecare mic câștig costă enorm.",
+       "src": "Curs 3, p. 11",
+       "img": "cost.png",
+       "alt": "Grafic: costul de producție crește tot mai abrupt când calitatea se apropie de 100%"
+      },
+      {
+       "type": "choice",
+       "q": "Cum crește costul de producție odată cu calitatea?",
+       "why": "Curba devine aproape verticală lângă 100%.",
+       "src": "Curs 3, p. 11",
+       "options": [
+        "Exponențial",
+        "Liniar",
+        "Logaritmic"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "info",
+       "title": "Proiectarea și ingineria valorii",
+       "body": "Proiectarea are **ponderea cea mai mare** în performanțele finale.\n**Ingineria valorii** calculează și minimizează costul fiecărei funcții. Costul produsului = suma costurilor funcțiilor.",
+       "src": "Curs 3, p. 14"
+      },
+      {
+       "type": "choice",
+       "q": "Care etapă contribuie cel mai mult la performanțele finale?",
+       "why": "O soluție prost aleasă nu mai poate fi reparată complet ulterior.",
+       "src": "Curs 3, p. 14",
+       "options": [
+        "Proiectarea",
+        "Fabricația",
+        "Utilizarea"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "type",
+       "q": "Funcțiile unui produs costă 12, 30 și 8 lei. Cât costă produsul, conform analizei valorii?",
+       "why": "Costul produsului este suma costurilor funcțiilor sale.",
+       "src": "Curs 3, p. 14",
+       "accept": [
+        "50"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "50"
+      },
+      {
+       "type": "order",
+       "q": "Ordonează etapele planului operațional.",
+       "why": "Implementarea înseamnă prototipul și seria „zero”.",
+       "src": "Curs 3, p. 15",
+       "items": [
+        "Documentarea",
+        "Definirea funcțiilor",
+        "Elaborarea variantelor",
+        "Evaluarea și alegerea",
+        "Proiectarea",
+        "Implementarea"
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "O funcție contribuie puțin la valoare, dar costă mult. Ce faci?",
+       "why": "Costul trebuie adus la nivelul utilității funcției.",
+       "src": "Curs 3, p. 15",
+       "options": [
+        "O reproiectezi",
+        "O păstrezi așa",
+        "Crești prețul"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "bank",
+       "q": "Echipele care elaborează un produs nou sunt mixte, ___: ingineri, ___ și alți specialiști.",
+       "why": "Analiza valorii este o metodă tehnico-economică.",
+       "src": "Curs 3, p. 14",
+       "answers": [
+        "interdisciplinare",
+        "economiști"
+       ],
+       "extra": [
+        "ierarhice",
+        "utilizatori"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fabricatie-si-utilizare",
+     "title": "Fabricație, service, triunghi",
+     "icon": "🔺",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Etapa de fabricație",
+       "body": "Calitatea depinde de materiile prime, de **uzura utilajelor** și de rigurozitatea controlului, pe faze și final. Metoda **„zero defecte”** previne defectele prin respectarea strictă a procesului.",
+       "src": "Curs 3, p. 16"
+      },
+      {
+       "type": "multi",
+       "q": "De ce depinde calitatea în fabricație?",
+       "why": "Service-ul ține de etapa de utilizare.",
+       "src": "Curs 3, p. 16",
+       "options": [
+        "Materiile prime",
+        "Uzura utilajelor",
+        "Controlul tehnic",
+        "Rețeaua de service"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Numărul de defecte scade brusc într-o lună. Ce recomandă cursul?",
+       "why": "Se caută cauzele și la creștere, și la scădere. Cele bune se încearcă a fi permanentizate.",
+       "src": "Curs 3, p. 16",
+       "options": [
+        "Afli cauza și încerci s-o păstrezi",
+        "Ignori, e un rezultat bun",
+        "Relaxezi controlul tehnic"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "bank",
+       "q": "Metoda „___ defecte” urmărește ___ defectelor prin respectarea procesului tehnologic.",
+       "why": "Scopul este ca defectele să nu apară deloc.",
+       "src": "Curs 3, p. 16",
+       "answers": [
+        "zero",
+        "prevenirea"
+       ],
+       "extra": [
+        "minim",
+        "repararea"
+       ]
+      },
+      {
+       "type": "info",
+       "title": "Etapa de utilizare",
+       "body": "Cumpărătorul judecă și ușurința întreținerii și a depanării, de aceea producătorul asigură **service**.\nImplicarea întregului personal duce de la produsul fără defecte la întreprinderea fără defecte: **managementul calității**.",
+       "src": "Curs 3, p. 17"
+      },
+      {
+       "type": "tf",
+       "q": "Managementul calității privește doar departamentul de control.",
+       "why": "Angajează întregul personal al firmei.",
+       "src": "Curs 3, p. 17",
+       "answer": false
+      },
+      {
+       "type": "type",
+       "q": "Cum se numește conceptul de „întreprindere fără defecte”? (două cuvinte)",
+       "why": "Pleacă de la produsul fără defecte și se extinde la toată firma.",
+       "src": "Curs 3, p. 17",
+       "accept": [
+        "managementul calitatii",
+        "management al calitatii"
+       ],
+       "show": "managementul calității"
+      },
+      {
+       "type": "info",
+       "title": "Triunghiul calității",
+       "body": "Cerințele pieței → **calitatea proiectării** → documentația tehnică → **calitatea fabricației** → produsul finit → **calitatea produsului** → înapoi la cerințe.",
+       "src": "Curs 3, p. 18",
+       "img": "triunghi.png",
+       "alt": "Triunghiul calității: cerințele beneficiarului, documentația tehnică și produsul finit, legate prin calitatea proiectării, fabricației și produsului"
+      },
+      {
+       "type": "match",
+       "q": "Ce leagă fiecare latură a triunghiului?",
+       "why": "Fiecare latură arată cât de fidel se trece de la un vârf la altul.",
+       "src": "Curs 3, p. 18",
+       "pairs": [
+        [
+         "Calitatea proiectării",
+         "cerințe → documentație"
+        ],
+        [
+         "Calitatea fabricației",
+         "documentație → produs finit"
+        ],
+        [
+         "Calitatea produsului",
+         "produs finit → cerințe"
+        ]
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Piesele respectă perfect desenul, dar desenul nu răspunde cerințelor clientului. Ce calitate lipsește?",
+       "why": "Ruptura este între cerințe și documentația tehnică.",
+       "src": "Curs 3, p. 18",
+       "options": [
+        "A proiectării",
+        "A fabricației",
+        "A controlului"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "order",
+       "q": "Ordonează drumul din triunghi, pornind de la piață.",
+       "why": "Produsul finit se compară din nou cu cerințele.",
+       "src": "Curs 3, p. 18",
+       "items": [
+        "Cerințele beneficiarului",
+        "Documentația tehnică",
+        "Produsul finit"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "standardizare",
+   "title": "Standardizarea",
+   "summary": "Tipuri, elaborare, simboluri, echivalență",
+   "notes": [
+    {
+     "title": "Standardul",
+     "body": "Document stabilit prin **consens** și aprobat de un organism **recunoscut**, pentru utilizări comune și repetate, în scopul unui grad optim de ordine.",
+     "src": "Curs 4, p. 2"
+    },
+    {
+     "title": "Istoric în România",
+     "body": "1928: Comisia de Standardizare\n1970: IRS\n1992: IRS reorganizat, în subordinea guvernului\n1998: ASRO",
+     "src": "Curs 4, p. 8"
+    },
+    {
+     "title": "Citirea simbolurilor",
+     "body": "STAS 2873-68: standard de stat, nr. 2873, anul 1968.\nSR 13534:2009: standard român, nr. 13534, anul 2009.\nSR 6182-12:2009: partea 12.",
+     "src": "Curs 4, p. 13-14"
+    },
+    {
+     "title": "Echivalență",
+     "body": "IDT = identic, EQV = echivalent, NEQ = neechivalent.",
+     "src": "Curs 4, p. 15"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "ce-e-standardul",
+     "title": "Ce este un standard",
+     "icon": "📘",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Standardizare și standard",
+       "body": "**Standardizarea** (EN 45020:2007) stabilește prevederi pentru o utilizare **comună și repetată**, ca să se obțină un grad optim de ordine.\n**Standardul** este documentul, stabilit prin **consens** și aprobat de un **organism recunoscut**.",
+       "src": "Curs 4, p. 1-2"
+      },
+      {
+       "type": "bank",
+       "q": "Standardul este stabilit prin ___ și aprobat de un organism ___.",
+       "why": "Consensul arată că toate părțile interesate au fost luate în considerare.",
+       "src": "Curs 4, p. 2",
+       "answers": [
+        "consens",
+        "recunoscut"
+       ],
+       "extra": [
+        "vot",
+        "privat"
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Ce urmărește standardizarea?",
+       "why": "Ordinea este optimă într-un context dat.",
+       "src": "Curs 4, p. 1",
+       "options": [
+        "Un grad optim de ordine",
+        "Un profit maxim",
+        "Un număr mare de norme"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "info",
+       "title": "Caracteristicile standardelor",
+       "body": "Coerente și consecvente, rezultă din participare, procese active, actualizate, referințe în contracte și instanță, recunoscute, **disponibile pentru oricine**.",
+       "src": "Curs 4, p. 3-4"
+      },
+      {
+       "type": "tf",
+       "q": "Standardele pot fi consultate doar de producători.",
+       "why": "Pot fi consultate și achiziționate fără restricție.",
+       "src": "Curs 4, p. 4",
+       "answer": false
+      },
+      {
+       "type": "match",
+       "q": "Leagă caracteristica de explicație.",
+       "why": "Standardele evoluează odată cu progresul social și tehnologic.",
+       "src": "Curs 4, p. 3-4",
+       "pairs": [
+        [
+         "Participare",
+         "consensul părților interesate"
+        ],
+        [
+         "Actualizare",
+         "revizuire periodică"
+        ],
+        [
+         "Referință",
+         "folosite în instanță"
+        ],
+        [
+         "Proces activ",
+         "bazate pe experiență reală"
+        ]
+       ]
+      },
+      {
+       "type": "multi",
+       "q": "Cine participă la elaborarea standardelor?",
+       "why": "Se urmărește reprezentarea tuturor intereselor relevante.",
+       "src": "Curs 4, p. 3",
+       "options": [
+        "Producători",
+        "Laboratoare",
+        "Consumatori",
+        "Autorități",
+        "Doar guvernul"
+       ],
+       "answers": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "type": "multi",
+       "q": "Care sunt avantaje ale standardizării?",
+       "why": "Diversitatea este ținută sub control, nu mărită.",
+       "src": "Curs 4, p. 7",
+       "options": [
+        "Interschimbabilitate",
+        "Protecția consumatorilor",
+        "Eliminarea barierelor comerciale",
+        "Creșterea diversității necontrolate"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "tf",
+       "q": "Un standard poate servi ca referință într-un proces comercial.",
+       "why": "Are statut de referință în contracte și în instanță.",
+       "src": "Curs 4, p. 4",
+       "answer": true
+      },
+      {
+       "type": "type",
+       "q": "Ce procedeu de acord stă la baza adoptării unui standard? (un cuvânt)",
+       "why": "Definiția spune „stabilit prin consens”.",
+       "src": "Curs 4, p. 2",
+       "accept": [
+        "consens",
+        "consensul"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tipuri-standarde",
+     "title": "Tipuri de standarde",
+     "icon": "🏷️",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Opt tipuri",
+       "body": "De **bază**, de **terminologie**, de **încercare**, de **produs**, de **proces**, pentru **servicii**, de **interfață** și de **date care trebuie indicate**.\nTipurile nu se exclud: un standard de produs poate conține și metode de încercare.",
+       "src": "Curs 4, p. 5-6"
+      },
+      {
+       "type": "match",
+       "q": "Leagă tipul de conținut.",
+       "why": "Cuvântul din denumire indică subiectul standardului.",
+       "src": "Curs 4, p. 5-6",
+       "pairs": [
+        [
+         "De bază",
+         "aplicare generală"
+        ],
+        [
+         "De terminologie",
+         "termeni și definiții"
+        ],
+        [
+         "De încercare",
+         "metode de testare"
+        ],
+        [
+         "De interfață",
+         "compatibilitate la legătură"
+        ]
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Un standard fixează dimensiunile mufei ca două aparate să se potrivească. De ce tip este?",
+       "why": "Se referă la compatibilitate în punctele de legătură.",
+       "src": "Curs 4, p. 6",
+       "options": [
+        "De interfață",
+        "De terminologie",
+        "De încercare"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "choice",
+       "q": "Un standard descrie cum se face proba de tracțiune. De ce tip este?",
+       "why": "Specifică o metodă de încercare.",
+       "src": "Curs 4, p. 5",
+       "options": [
+        "De încercare",
+        "De produs",
+        "De proces"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "tf",
+       "q": "Un standard nu poate fi în același timp de produs și de încercare.",
+       "why": "Poate, dacă prevede și metode de încercare pentru caracteristicile produsului.",
+       "src": "Curs 4, p. 6",
+       "answer": false
+      },
+      {
+       "type": "multi",
+       "q": "Ce poate prevedea un standard de încercare, pe lângă metodă?",
+       "why": "Sunt prevederi legate de încercare.",
+       "src": "Curs 4, p. 5",
+       "options": [
+        "Eșantionarea",
+        "Metode statistice",
+        "Ordinea încercărilor",
+        "Prețul produsului"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "bank",
+       "q": "Standardele de produs, proces și servicii asigură ___ de ___.",
+       "why": "Cele trei definiții diferă doar prin obiect.",
+       "src": "Curs 4, p. 5-6",
+       "answers": [
+        "aptitudinea",
+        "utilizare"
+       ],
+       "extra": [
+        "dreptul",
+        "vânzare"
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Un standard cere ca pe etichetă să apară puterea, tensiunea și masa. De ce tip este?",
+       "why": "Conține lista caracteristicilor ale căror valori trebuie indicate.",
+       "src": "Curs 4, p. 6",
+       "options": [
+        "De date care trebuie indicate",
+        "De bază",
+        "De terminologie"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "type",
+       "q": "Un standard definește cuvintele folosite într-un domeniu. „Standard de ...”",
+       "why": "Poate avea și note explicative, figuri sau exemple.",
+       "src": "Curs 4, p. 5",
+       "accept": [
+        "terminologie"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "elaborarea-standardelor",
+     "title": "Istoric și elaborare",
+     "icon": "🛠️",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Standardizarea în România",
+       "body": "**1928**: Comisia de Standardizare, pe lângă Consiliul de Miniștri\n**1970**: Institutul Român de Standardizare (IRS)\n**1992**: IRS reorganizat, în subordinea guvernului\n**1998**: ASRO, care preia activitatea IRS",
+       "src": "Curs 4, p. 8"
+      },
+      {
+       "type": "match",
+       "q": "Leagă anul de eveniment.",
+       "why": "ASRO continuă activitatea IRS.",
+       "src": "Curs 4, p. 8",
+       "pairs": [
+        [
+         "1928",
+         "Comisia de Standardizare"
+        ],
+        [
+         "1970",
+         "înființarea IRS"
+        ],
+        [
+         "1992",
+         "reorganizarea IRS"
+        ],
+        [
+         "1998",
+         "constituirea ASRO"
+        ]
+       ]
+      },
+      {
+       "type": "type",
+       "q": "Ce organism preia activitatea IRS în 1998? (acronim)",
+       "why": "Asociația de Standardizare din România.",
+       "src": "Curs 4, p. 8",
+       "accept": [
+        "ASRO"
+       ]
+      },
+      {
+       "type": "info",
+       "title": "Etapele elaborării",
+       "body": "a) documentare preliminară → b) documentare completă → c) proiect, prima redactare → d) consultarea factorilor interesați → e) redactarea I îmbunătățită → f) ședința de colectiv → g) dosarul standard → h) examinarea la ASRO → i) aprobarea",
+       "src": "Curs 4, p. 9-12"
+      },
+      {
+       "type": "order",
+       "q": "Ordonează etapele elaborării unui standard.",
+       "why": "Întâi te documentezi, apoi scrii, consulți și armonizezi.",
+       "src": "Curs 4, p. 9-12",
+       "items": [
+        "Documentarea preliminară",
+        "Documentarea completă",
+        "Prima redactare a proiectului",
+        "Consultarea factorilor interesați",
+        "Ședința de colectiv",
+        "Aprobarea"
+       ]
+      },
+      {
+       "type": "type",
+       "q": "În câte zile trimit factorii interesați punctele lor de vedere?",
+       "why": "Termenul este de 30 de zile, către comitetele tehnice.",
+       "src": "Curs 4, p. 11",
+       "accept": [
+        "30"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "30"
+      },
+      {
+       "type": "choice",
+       "q": "Ce se urmărește în ședința de colectiv?",
+       "why": "Participă delegații permanenți ai părților interesate.",
+       "src": "Curs 4, p. 11",
+       "options": [
+        "Acordul asupra opiniilor divergente",
+        "Numerotarea standardului",
+        "Documentarea preliminară"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "info",
+       "title": "Examinarea și aprobarea",
+       "body": "Comitetul de Orientare și Programe hotărăște: **avizare, amânare sau sistare**.\nStandardele importante se aprobă prin **decret prezidențial / hotărâre de guvern**, cele obișnuite de **Directorul General sau Consiliul de administrație ASRO**.",
+       "src": "Curs 4, p. 12"
+      },
+      {
+       "type": "multi",
+       "q": "Ce poate hotărî Comitetul de Orientare și Programe?",
+       "why": "Decretul este o formă de aprobare ulterioară, pentru standardele importante.",
+       "src": "Curs 4, p. 12",
+       "options": [
+        "Avizarea",
+        "Amânarea avizării",
+        "Sistarea lucrărilor",
+        "Aprobarea prin decret"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Cine aprobă un standard obișnuit?",
+       "why": "Sau Consiliul de administrație ASRO.",
+       "src": "Curs 4, p. 12",
+       "options": [
+        "Directorul General ASRO",
+        "Președintele României",
+        "Ședința de colectiv"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "order",
+       "q": "Ce urmează după aprobare?",
+       "why": "Așa ajunge standardul la utilizatori.",
+       "src": "Curs 4, p. 12",
+       "items": [
+        "Numerotare",
+        "Multiplicare",
+        "Difuzare"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "simboluri-standarde",
+     "title": "Simboluri și echivalență",
+     "icon": "🔖",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Cum citești un standard",
+       "body": "**STAS 2873-68**: standard de stat, numărul 2873, în vigoare din 1968.\n**SR 13534:2009**: standard român, aprobat după 1992.\n**SR 6182-12:2009**: partea 12 a standardului 6182.",
+       "src": "Curs 4, p. 13-14"
+      },
+      {
+       "type": "type",
+       "q": "În ce an a intrat în vigoare STAS 6669/1-86? Scrie anul complet.",
+       "why": "La STAS, anul se scrie cu 2 cifre. Cifra 1 de după bară este numărul părții.",
+       "src": "Curs 4, p. 13-14",
+       "accept": [
+        "1986"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "1986"
+      },
+      {
+       "type": "choice",
+       "q": "În SR 6182-26:2009, ce înseamnă 26?",
+       "why": "Anul este după două puncte, iar numărul standardului este 6182.",
+       "src": "Curs 4, p. 14",
+       "options": [
+        "Numărul părții",
+        "Anul intrării în vigoare",
+        "Numărul standardului"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "tf",
+       "q": "Sigla SR apare la standardele aprobate după 1992.",
+       "why": "Înainte se folosea STAS.",
+       "src": "Curs 4, p. 13",
+       "answer": true
+      },
+      {
+       "type": "info",
+       "title": "Organisme de standardizare",
+       "body": "**Internaționale**: ISO, IEC (electrotehnică), ITU (telecomunicații).\n**Europene**: CEN, CENELEC (electrotehnică), ETSI (telecomunicații).",
+       "src": "Curs 4, p. 14"
+      },
+      {
+       "type": "match",
+       "q": "Leagă organismul de domeniu.",
+       "why": "CENELEC și ETSI sunt corespondentele europene pentru IEC și ITU.",
+       "src": "Curs 4, p. 14",
+       "pairs": [
+        [
+         "IEC",
+         "electrotehnică, mondial"
+        ],
+        [
+         "ITU",
+         "telecomunicații, mondial"
+        ],
+        [
+         "CENELEC",
+         "electrotehnică, Europa"
+        ],
+        [
+         "ETSI",
+         "telecomunicații, Europa"
+        ]
+       ]
+      },
+      {
+       "type": "info",
+       "title": "Grade de echivalență",
+       "body": "**IDT**: identic, adică o traducere a celui internațional (sigla SR ISO sau SR EN).\n**EQV**: echivalent, cu abateri tehnice minore.\n**NEQ**: neechivalent.",
+       "src": "Curs 4, p. 15"
+      },
+      {
+       "type": "match",
+       "q": "Leagă simbolul de grad.",
+       "why": "Gradul se indică pe copertă.",
+       "src": "Curs 4, p. 15",
+       "pairs": [
+        [
+         "IDT",
+         "identic"
+        ],
+        [
+         "EQV",
+         "echivalent"
+        ],
+        [
+         "NEQ",
+         "neechivalent"
+        ]
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Un standard român are structură diferită și mici abateri tehnice față de ISO. Ce simbol poartă?",
+       "why": "Abaterile minore păstrează reversibilitatea, deci este echivalent.",
+       "src": "Curs 4, p. 15",
+       "options": [
+        "EQV",
+        "IDT",
+        "NEQ"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "tf",
+       "q": "Un standard român mai sever decât cel internațional este neechivalent.",
+       "why": "NEQ se aplică atât celor mai puțin severe, cât și celor mai severe.",
+       "src": "Curs 4, p. 15",
+       "answer": true
+      },
+      {
+       "type": "type",
+       "q": "Ce siglă, pe lângă SR EN, poartă standardul român identic cu unul ISO?",
+       "why": "Este o traducere a standardului internațional.",
+       "src": "Curs 4, p. 15",
+       "accept": [
+        "SR ISO"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "materiale",
+   "title": "Materiale metalice și oțeluri",
+   "summary": "Proprietăți, aliaje, tipuri de oțel",
+   "notes": [
+    {
+     "title": "Metale și aliaje",
+     "body": "Brute 80-99%, tehnice 99-99,9%, pure > 99,9%.\nFe+C = oțel, Cu+Zn = alamă, Cu+Sn = bronz.",
+     "src": "Curs 5, p. 3-5"
+    },
+    {
+     "title": "Perechi contrare",
+     "body": "Elasticitate ↔ rigiditate\nPlasticitate ↔ fragilitate",
+     "src": "Curs 5, p. 7"
+    },
+    {
+     "title": "Oțel sau fontă",
+     "body": "Oțel: C ≤ 2,14%.\nFontă: C între 2,14% și 6,67%.",
+     "src": "Curs 5, p. 9"
+    },
+    {
+     "title": "Sulf și fosfor",
+     "body": "Oțel carbon de calitate: max. 0,045% fiecare.\nOțel carbon superior: max. 0,035%.",
+     "src": "Curs 5, p. 12"
+    },
+    {
+     "title": "Elemente de aliere",
+     "body": "Mn: duritate, uzură. Cr: coroziune, stabilitate termică. Si: pierderi magnetice mici. Ni: tenacitate. Mo: fluaj. W: refractaritate, carburi dure. Pb: așchiere.",
+     "src": "Curs 5, p. 16"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "metale-si-aliaje",
+     "title": "Metale și aliaje",
+     "icon": "⚙️",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Alegerea materialului",
+       "body": "Contează: rezistența mecanică, durabilitatea piesei, comportarea în exploatare și prețul de cost.\nProiectantul folosește la maximum proprietățile materialului, cu cheltuieli minime.",
+       "src": "Curs 5, p. 1-2"
+      },
+      {
+       "type": "multi",
+       "q": "Ce cerințe contează la alegerea materialului unei piese?",
+       "why": "A patra cerință este comportarea în exploatare.",
+       "src": "Curs 5, p. 1",
+       "options": [
+        "Rezistența mecanică",
+        "Durabilitatea",
+        "Prețul de cost",
+        "Anul standardului"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "info",
+       "title": "Metal sau aliaj",
+       "body": "Un **metal pur** are o singură specie de atomi. Un **aliaj** are două sau mai multe. Metalul preponderent este **componentul de bază** și dă, de obicei, numele aliajului.\nDupă puritate: brute 80-99%, tehnice 99-99,9%, pure > 99,9%.",
+       "src": "Curs 5, p. 3, 5"
+      },
+      {
+       "type": "choice",
+       "q": "Cuprul electrolitic are 99,95% Cu. În ce categorie intră?",
+       "why": "Depășește 99,9%. Se folosește la conductoare.",
+       "src": "Curs 5, p. 5",
+       "options": [
+        "Metal pur",
+        "Metal tehnic",
+        "Metal brut"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "choice",
+       "q": "O tablă de cupru are 99,5% Cu. În ce categorie intră?",
+       "why": "Intervalul tehnic este 99-99,9%: table, benzi, țevi.",
+       "src": "Curs 5, p. 5",
+       "options": [
+        "Metal tehnic",
+        "Metal pur",
+        "Metal brut"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "tf",
+       "q": "Aliajul primește, de obicei, numele componentului aflat în cantitatea cea mai mică.",
+       "why": "Numele vine de la componentul de bază, cel preponderent.",
+       "src": "Curs 5, p. 3",
+       "answer": false
+      },
+      {
+       "type": "info",
+       "title": "Aliaje după numărul elementelor",
+       "body": "**Binare**: Fe+C (oțel), Cu+Zn (alamă), Cu+Sn (bronz)\n**Ternare**: Fe+C+Cr (oțel aliat), Cu+Zn+Sn (alame speciale)\n**Complexe**: Fe+C+Cu+Mo+V+Cr (oțel rapid)",
+       "src": "Curs 5, p. 4-5"
+      },
+      {
+       "type": "match",
+       "q": "Leagă aliajul de compoziție.",
+       "why": "Alama are zinc, bronzul clasic are staniu.",
+       "src": "Curs 5, p. 5",
+       "pairs": [
+        [
+         "Alamă",
+         "Cu + Zn"
+        ],
+        [
+         "Bronz",
+         "Cu + Sn"
+        ],
+        [
+         "Oțel",
+         "Fe + C"
+        ],
+        [
+         "Oțel aliat",
+         "Fe + C + Cr"
+        ]
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Oțelul rapid (Fe+C+Cu+Mo+V+Cr) este un aliaj...",
+       "why": "Are mai mult de trei elemente.",
+       "src": "Curs 5, p. 5",
+       "options": [
+        "complex",
+        "ternar",
+        "binar"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "bank",
+       "q": "Un metal de bază și un singur element de aliere formează un aliaj ___, iar cu două elemente de aliere unul ___.",
+       "why": "Se numără toate componentele, inclusiv baza.",
+       "src": "Curs 5, p. 4",
+       "answers": [
+        "binar",
+        "ternar"
+       ],
+       "extra": [
+        "complex",
+        "pur"
+       ]
+      },
+      {
+       "type": "type",
+       "q": "Ce aliaj se obține din cupru și staniu? (un cuvânt)",
+       "why": "Cu zinc ar fi fost alamă.",
+       "src": "Curs 5, p. 5",
+       "accept": [
+        "bronz",
+        "bronzul"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "proprietati-mecanice",
+     "title": "Proprietăți mecanice",
+     "icon": "💪",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Elastic și rigid, plastic și fragil",
+       "body": "**Elasticitate**: revine la forma inițială.\n**Rigiditate**: se opune deformației elastice (contrara elasticității).\n**Plasticitate**: rămâne deformat.\n**Fragilitate**: se rupe practic fără deformație plastică (contrara plasticității).",
+       "src": "Curs 5, p. 7"
+      },
+      {
+       "type": "match",
+       "q": "Leagă proprietatea de comportare.",
+       "why": "Sunt două perechi de contrarii.",
+       "src": "Curs 5, p. 7",
+       "pairs": [
+        [
+         "Elasticitate",
+         "revine la formă"
+        ],
+        [
+         "Plasticitate",
+         "rămâne deformat"
+        ],
+        [
+         "Fragilitate",
+         "se rupe fără deformare"
+        ],
+        [
+         "Rigiditate",
+         "se opune deformării elastice"
+        ]
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Îndoi o sârmă și rămâne îndoită. Ce proprietate observi?",
+       "why": "Nu revine la forma inițială după ce forța dispare.",
+       "src": "Curs 5, p. 7",
+       "options": [
+        "Plasticitate",
+        "Elasticitate",
+        "Fragilitate"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "bank",
+       "q": "Rigiditatea este contrara ___, iar fragilitatea este contrara ___.",
+       "why": "Reține perechile, se confundă ușor.",
+       "src": "Curs 5, p. 7",
+       "answers": [
+        "elasticității",
+        "plasticității"
+       ],
+       "extra": [
+        "durității",
+        "tenacității"
+       ]
+      },
+      {
+       "type": "info",
+       "title": "Fluaj, tenacitate, duritate",
+       "body": "**Fluaj**: deformare lentă și continuă, în timp, sub sarcină **constantă**.\n**Tenacitate**: acumulează multă energie de deformație plastică până la rupere.\n**Duritate**: rezistă la pătrunderea unui corp mai dur și la uzură.",
+       "src": "Curs 5, p. 7"
+      },
+      {
+       "type": "choice",
+       "q": "Un cablu se alungește încet, ani la rând, sub aceeași greutate. Cum se numește fenomenul?",
+       "why": "Cuvintele-cheie: lent, continuu, sarcină constantă.",
+       "src": "Curs 5, p. 7",
+       "options": [
+        "Fluaj",
+        "Tenacitate",
+        "Elasticitate"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "choice",
+       "q": "Un material absoarbe multă energie înainte să se rupă. Ce proprietate are?",
+       "why": "Duritatea se referă la pătrunderea în stratul de suprafață.",
+       "src": "Curs 5, p. 7",
+       "options": [
+        "Tenacitate",
+        "Duritate",
+        "Rigiditate"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "tf",
+       "q": "Un material dur se uzează greu prin frecare.",
+       "why": "Face parte din definiția durității.",
+       "src": "Curs 5, p. 7",
+       "answer": true
+      },
+      {
+       "type": "match",
+       "q": "Leagă solicitarea de sinonim.",
+       "why": "Alte solicitări sunt încovoierea, forfecarea și cea mixtă.",
+       "src": "Curs 5, p. 7",
+       "pairs": [
+        [
+         "Întindere",
+         "tracțiune"
+        ],
+        [
+         "Răsucire",
+         "torsiune"
+        ],
+        [
+         "Presare",
+         "compresiune"
+        ]
+       ]
+      },
+      {
+       "type": "type",
+       "q": "O bară de sticlă se rupe brusc, fără deformație plastică. Ce proprietate ilustrează?",
+       "why": "Este contrara plasticității.",
+       "src": "Curs 5, p. 7",
+       "accept": [
+        "fragilitate",
+        "fragilitatea"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "alte-proprietati",
+     "title": "Alte proprietăți",
+     "icon": "🧲",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Trei mari grupe",
+       "body": "**Funcționale**: fizice, chimice, mecanice. Nu depind de locul folosirii.\n**Tehnologice**: cât de ușor se prelucrează materialul.\n**De utilizare**: fiabilitate, economicitate, aspect estetic, durată de serviciu.",
+       "src": "Curs 5, p. 6-8"
+      },
+      {
+       "type": "match",
+       "q": "Leagă proprietatea de grupă.",
+       "why": "Fizicele și chimicele fac parte din cele funcționale.",
+       "src": "Curs 5, p. 6",
+       "pairs": [
+        [
+         "Densitate",
+         "fizică"
+        ],
+        [
+         "Stabilitate la coroziune",
+         "chimică"
+        ],
+        [
+         "Sudabilitate",
+         "tehnologică"
+        ],
+        [
+         "Fiabilitate",
+         "de utilizare"
+        ]
+       ]
+      },
+      {
+       "type": "multi",
+       "q": "Care sunt proprietăți fizice?",
+       "why": "Călibilitatea este tehnologică, iar stabilitatea la oxidare este chimică.",
+       "src": "Curs 5, p. 6",
+       "options": [
+        "Temperatura de topire",
+        "Conductivitatea electrică",
+        "Permeabilitatea magnetică",
+        "Călibilitatea",
+        "Stabilitatea la oxidare"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "tf",
+       "q": "Proprietățile funcționale depind de locul în care este folosit materialul.",
+       "why": "Sunt independente de locul și modul de folosire.",
+       "src": "Curs 5, p. 7",
+       "answer": false
+      },
+      {
+       "type": "info",
+       "title": "Proprietăți tehnologice",
+       "body": "**Turnabilitate**: ia forma cavității la solidificare.\n**Deformabilitate**: suportă deformări permanente mari.\n**Uzinabilitate**: se prelucrează prin detașare de particule.\n**Sudabilitate**: se asamblează nedemontabil.\n**Călibilitate**: devine mai dur la răcire bruscă.",
+       "src": "Curs 5, p. 8"
+      },
+      {
+       "type": "match",
+       "q": "Leagă proprietatea de procedeu.",
+       "why": "Numele trimite la procedeu: turnare, uzinare, sudare, călire.",
+       "src": "Curs 5, p. 8",
+       "pairs": [
+        [
+         "Turnabilitate",
+         "solidificare în formă"
+        ],
+        [
+         "Uzinabilitate",
+         "detașare de particule"
+        ],
+        [
+         "Sudabilitate",
+         "asamblare nedemontabilă"
+        ],
+        [
+         "Călibilitate",
+         "răcire bruscă"
+        ]
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "O piesă se frezează ușor. Ce proprietate bună are materialul?",
+       "why": "Frezarea detașează particule de material.",
+       "src": "Curs 5, p. 8",
+       "options": [
+        "Uzinabilitate",
+        "Turnabilitate",
+        "Călibilitate"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "bank",
+       "q": "Călibilitatea este proprietatea de a deveni mai ___ în urma răcirii ___.",
+       "why": "Răcirea pornește de la o anumită temperatură.",
+       "src": "Curs 5, p. 8",
+       "answers": [
+        "dur",
+        "bruște"
+       ],
+       "extra": [
+        "plastic",
+        "lente"
+       ]
+      },
+      {
+       "type": "type",
+       "q": "Cum se numește proprietatea de a umple exact o formă de turnare la solidificare?",
+       "why": "Materialul topit ia dimensiunile impuse de cavitate.",
+       "src": "Curs 5, p. 8",
+       "accept": [
+        "turnabilitate",
+        "turnabilitatea"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "oteluri",
+     "title": "Tipuri de oțel",
+     "icon": "🏗️",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Aliaje feroase",
+       "body": "Feroasele reprezintă peste 90% din materialele folosite în industrie.\n**Oțel**: C până la 2,14%. **Fontă**: C între 2,14% și 6,67%.\nDupă compoziție, oțelurile sunt: carbon, slab aliate, aliate.",
+       "src": "Curs 5, p. 9-10"
+      },
+      {
+       "type": "choice",
+       "q": "Un aliaj Fe-C are 3,5% carbon. Ce este?",
+       "why": "Depășește pragul de 2,14%.",
+       "src": "Curs 5, p. 9",
+       "options": [
+        "Fontă",
+        "Oțel",
+        "Alamă"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "type",
+       "q": "Până la ce procent de carbon un aliaj feros este oțel?",
+       "why": "Peste 2,14% și până la 6,67% vorbim de fontă.",
+       "src": "Curs 5, p. 9",
+       "accept": [
+        "2.14"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "2,14"
+      },
+      {
+       "type": "info",
+       "title": "Oțelurile carbon",
+       "body": "**Obișnuit**: de regulă fără tratament termic, pentru construcții.\n**De calitate**: tratat termic, S și P max. 0,045% fiecare.\n**Superior**: S și P max. 0,035%.",
+       "src": "Curs 5, p. 11-12"
+      },
+      {
+       "type": "order",
+       "q": "Ordonează oțelurile carbon după calitate, crescător.",
+       "why": "Cu cât calitatea crește, cu atât sulful și fosforul admise scad.",
+       "src": "Curs 5, p. 12",
+       "items": [
+        "Obișnuit",
+        "De calitate",
+        "Superior"
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Un oțel carbon are 0,040% S și 0,040% P. Ce poate fi cel mult?",
+       "why": "Este sub 0,045%, dar peste limita de 0,035% a oțelului superior.",
+       "src": "Curs 5, p. 12",
+       "options": [
+        "De calitate",
+        "Superior",
+        "Nici obișnuit"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "tf",
+       "q": "Piesele din oțel carbon de calitate se folosesc fără tratament termic.",
+       "why": "Sunt tratate termic. Cel obișnuit se folosește, de regulă, netratat.",
+       "src": "Curs 5, p. 12",
+       "answer": false
+      },
+      {
+       "type": "info",
+       "title": "Oțeluri aliate",
+       "body": "**Slab aliate**: elemente introduse voit, în limite mici (ex. Mn 0,8-1,8%).\n**Aliate**: cel puțin un element depășește limita maximă de la cele slab aliate. Se folosesc doar tratate termic.\n**Înalt aliate**: suma elementelor de aliere peste 10%.",
+       "src": "Curs 5, p. 13-14"
+      },
+      {
+       "type": "choice",
+       "q": "Un oțel are 1,2% Mn ca singur element de aliere. Cum este?",
+       "why": "1,2% se află între 0,8 și 1,8%.",
+       "src": "Curs 5, p. 13",
+       "options": [
+        "Slab aliat",
+        "Înalt aliat",
+        "Oțel carbon"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "type",
+       "q": "Peste ce sumă a elementelor de aliere, în %, un oțel este înalt aliat?",
+       "why": "Sau dacă un element singur atinge valori mari, de exemplu Cr = 6%.",
+       "src": "Curs 5, p. 14",
+       "accept": [
+        "10"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "10"
+      },
+      {
+       "type": "bank",
+       "q": "Oțelurile mediu și înalt aliate se folosesc doar tratate ___.",
+       "why": "Așa își ating calitățile superioare.",
+       "src": "Curs 5, p. 14",
+       "answers": [
+        "termic"
+       ],
+       "extra": [
+        "mecanic",
+        "chimic"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "elemente-de-aliere",
+     "title": "Elemente de aliere",
+     "icon": "🧪",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Ce aduce fiecare element",
+       "body": "**Mn**: duritate, rezistență la uzură, reduce influența sulfului\n**Cr**: stabilitate termică, rezistență la coroziune\n**Si**: dezoxidant, scade pierderile magnetice\n**Ni**: tenacitate\n**Pb**: prelucrare prin așchiere",
+       "src": "Curs 5, p. 16"
+      },
+      {
+       "type": "match",
+       "q": "Leagă elementul de efectul principal.",
+       "why": "Sunt efectele care deosebesc elementele între ele.",
+       "src": "Curs 5, p. 16",
+       "pairs": [
+        [
+         "Ni",
+         "tenacitate"
+        ],
+        [
+         "Pb",
+         "așchiere ușoară"
+        ],
+        [
+         "Si",
+         "pierderi magnetice mici"
+        ],
+        [
+         "Mn",
+         "reduce influența sulfului"
+        ]
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Ce element alegi pentru miezul unui transformator?",
+       "why": "Reduce pierderile prin histerezis și curenții turbionari.",
+       "src": "Curs 5, p. 16",
+       "options": [
+        "Siliciu",
+        "Nichel",
+        "Plumb"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "info",
+       "title": "Alte elemente",
+       "body": "**Mo**: rezistență la fluaj, scade fragilitatea la călire\n**W**: refractaritate, carburi dure\n**Al**: dezoxidează\n**Cu**: rezistență la coroziune și mecanică",
+       "src": "Curs 5, p. 16"
+      },
+      {
+       "type": "choice",
+       "q": "Ce element formează carburi dure, rezistente la uzură, și crește refractaritatea?",
+       "why": "Wolframul crește și călibilitatea, și duritatea.",
+       "src": "Curs 5, p. 16",
+       "options": [
+        "Wolfram",
+        "Cupru",
+        "Aluminiu"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "multi",
+       "q": "Ce elemente au efect dezoxidant, conform cursului?",
+       "why": "Nichelul crește tenacitatea, iar plumbul prelucrabilitatea.",
+       "src": "Curs 5, p. 16",
+       "options": [
+        "Siliciu",
+        "Aluminiu",
+        "Nichel",
+        "Plumb"
+       ],
+       "answers": [
+        0,
+        1
+       ]
+      },
+      {
+       "type": "tf",
+       "q": "Plumbul se adaugă pentru piese prelucrate prin așchiere de mare precizie.",
+       "why": "Mărește prelucrabilitatea prin așchiere.",
+       "src": "Curs 5, p. 16",
+       "answer": true
+      },
+      {
+       "type": "info",
+       "title": "După procedeul de elaborare",
+       "body": "**Convertizor**: dure, bine sudabile.\n**Siemens-Martin**: cel mai vechi și mai utilizat, conform cursului.\n**Electrice**: calitate superioară, fără cenușă și impurități de la combustibil.\n**De creuzet** și **procedee moderne**: calitate superioară.",
+       "src": "Curs 5, p. 17"
+      },
+      {
+       "type": "choice",
+       "q": "De ce sunt oțelurile electrice de calitate superioară?",
+       "why": "În plus, temperatura se poate regla rapid.",
+       "src": "Curs 5, p. 17",
+       "options": [
+        "Lipsesc impuritățile din combustibil",
+        "Conțin mai mult carbon",
+        "Se răcesc mai lent"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "match",
+       "q": "Leagă oțelul de trăsătură.",
+       "why": "Așa sunt descrise în curs.",
+       "src": "Curs 5, p. 17",
+       "pairs": [
+        [
+         "Siemens-Martin",
+         "cel mai vechi procedeu"
+        ],
+        [
+         "Electric",
+         "reglare rapidă a temperaturii"
+        ],
+        [
+         "Procedee moderne",
+         "puritate înaltă"
+        ]
+       ]
+      },
+      {
+       "type": "type",
+       "q": "Scrie simbolul chimic al elementului care mărește tenacitatea statică și dinamică.",
+       "why": "Nichelul crește și rezistența la coroziune.",
+       "src": "Curs 5, p. 16",
+       "accept": [
+        "Ni",
+        "nichel"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "simbolizare-tratamente",
+   "title": "Simbolizare, fonte, tratamente",
+   "summary": "OL, OLC, OSC, recoacere, călire",
+   "notes": [
+    {
+     "title": "Simboluri pentru oțeluri",
+     "body": "OT, OL, OLT + cifre = rezistența la rupere, daN/mm²\nOLC, AUT + cifre = carbon în **sutimi** de %\nOSC + cifre = carbon în **zecimi** de %",
+     "src": "Curs 6, p. 1-4"
+    },
+    {
+     "title": "Aliate pentru construcții",
+     "body": "18MoCrNi13: 18 = 0,18% C, apoi elementele, 13 = 1,3% din ultimul element (Ni).",
+     "src": "Curs 6, p. 4"
+    },
+    {
+     "title": "Tratamente termice",
+     "body": "Ciclu: încălzire - menținere - răcire.\nRecoacere (primar), călire, revenire (secundare).",
+     "src": "Curs 6, p. 7-12"
+    },
+    {
+     "title": "Termochimice",
+     "body": "C: cementare. N: nitrurare. C+N: carbonitrurare. S: sulfizare. Cr: cromizare. Si: silicizare. B: borizare. Zn: zincare.",
+     "src": "Curs 6, p. 13"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "simboluri-oteluri-1",
+     "title": "Simboluri: OT, OL, OLC",
+     "icon": "🔤",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Cifrele pot însemna rezistență",
+       "body": "**OT 40-1**: oțel **turnat**, rezistența la rupere min. 40 daN/mm², grupa 1.\n**OL 50**: oțel **laminat**, 50 daN/mm².\nGrupe la OT: 1 - rezistență la tracțiune și alungire; 2 - și limita de curgere; 3 - gâtuirea și rezistența.",
+       "src": "Curs 6, p. 1-2"
+      },
+      {
+       "type": "type",
+       "q": "Ce rezistență minimă la rupere are OT 55-3, în daN/mm²?",
+       "why": "Primele două cifre dau rezistența, iar ultima grupa.",
+       "src": "Curs 6, p. 1",
+       "accept": [
+        "55"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "55"
+      },
+      {
+       "type": "choice",
+       "q": "Ce garantează, în plus, grupa 2 la oțelurile turnate?",
+       "why": "Grupa 1 garantează rezistența și alungirea.",
+       "src": "Curs 6, p. 1",
+       "options": [
+        "Limita de curgere",
+        "Gâtuirea",
+        "Conținutul de carbon"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "bank",
+       "q": "OT înseamnă oțel ___, iar OL înseamnă oțel ___.",
+       "why": "Ambele se simbolizează prin rezistența la rupere.",
+       "src": "Curs 6, p. 1-2",
+       "answers": [
+        "turnat",
+        "laminat"
+       ],
+       "extra": [
+        "tratat",
+        "lustruit"
+       ]
+      },
+      {
+       "type": "info",
+       "title": "Cifrele pot însemna carbon",
+       "body": "**OLC 45**: oțel carbon **de calitate**, cu 45 de sutimi de procent, adică 0,45% C.\n**OLC30X**: calitate **superioară**, cu 0,3% C.",
+       "src": "Curs 6, p. 2"
+      },
+      {
+       "type": "type",
+       "q": "Ce procent de carbon are OLC 60?",
+       "why": "60 de sutimi de procent înseamnă 0,60%.",
+       "src": "Curs 6, p. 2",
+       "accept": [
+        "0.6"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "0,6"
+      },
+      {
+       "type": "choice",
+       "q": "Care este diferența dintre OL 37 și OLC 35?",
+       "why": "Litera C trădează conținutul de carbon.",
+       "src": "Curs 6, p. 2",
+       "options": [
+        "OL arată rezistența, OLC carbonul",
+        "OL arată carbonul, OLC rezistența",
+        "Ambele arată carbonul"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "tf",
+       "q": "OLC 45 are rezistența la rupere de 45 daN/mm².",
+       "why": "45 reprezintă carbonul, în sutimi de procent.",
+       "src": "Curs 6, p. 2",
+       "answer": false
+      },
+      {
+       "type": "match",
+       "q": "Descifrează simbolurile.",
+       "why": "Întâi literele, apoi cifrele.",
+       "src": "Curs 6, p. 1-2",
+       "pairs": [
+        [
+         "OL 32",
+         "32 daN/mm²"
+        ],
+        [
+         "OLC 45",
+         "0,45% C"
+        ],
+        [
+         "OT 40-2",
+         "turnat, grupa 2"
+        ],
+        [
+         "OLC30X",
+         "calitate superioară"
+        ]
+       ]
+      },
+      {
+       "type": "type",
+       "q": "Scrie simbolul unui oțel carbon de calitate cu 0,25% carbon.",
+       "why": "0,25% înseamnă 25 de sutimi.",
+       "src": "Curs 6, p. 2",
+       "accept": [
+        "OLC 25",
+        "OLC25"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "simboluri-oteluri-2",
+     "title": "Simboluri speciale",
+     "icon": "🔣",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Oțeluri cu destinație specială",
+       "body": "**AUT 20**: pentru mașini-unelte automate, 0,20% C\n**OLP**: laminat fosforos, pentru piulițe\n**K**: cazane și recipiente sub presiune\n**OLT 35**: țevi laminate la cald, 35 daN/mm²",
+       "src": "Curs 6, p. 3"
+      },
+      {
+       "type": "match",
+       "q": "Leagă simbolul de utilizare.",
+       "why": "T de la țevi, P de la fosfor.",
+       "src": "Curs 6, p. 3",
+       "pairs": [
+        [
+         "AUT",
+         "mașini automate"
+        ],
+        [
+         "OLP",
+         "piulițe"
+        ],
+        [
+         "K",
+         "cazane"
+        ],
+        [
+         "OLT",
+         "țevi"
+        ]
+       ]
+      },
+      {
+       "type": "type",
+       "q": "Ce procent de carbon are AUT 12?",
+       "why": "Cifrele dau carbonul în sutimi de procent.",
+       "src": "Curs 6, p. 3",
+       "accept": [
+        "0.12"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "0,12"
+      },
+      {
+       "type": "choice",
+       "q": "De ce conțin sulf oțelurile AUT?",
+       "why": "Așchia fragilă se rupe ușor pe mașinile automate.",
+       "src": "Curs 6, p. 3",
+       "options": [
+        "Pentru o așchie fragilă",
+        "Pentru rezistență la coroziune",
+        "Pentru sudare ușoară"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "info",
+       "title": "Scule, aliate, electrotehnice",
+       "body": "**OSC13**: oțel carbon pentru **scule**, 13 zecimi = 1,3% C\n**18MoCrNi13**: 0,18% C, aliat cu Mo, Cr și Ni, cu 1,3% Ni\n**E III-2,5**: electrotehnic, III = siliciul în procente, 2,5 = pierderile magnetice",
+       "src": "Curs 6, p. 4"
+      },
+      {
+       "type": "type",
+       "q": "Ce procent de carbon are OSC8?",
+       "why": "La OSC carbonul este în zecimi de procent, nu în sutimi.",
+       "src": "Curs 6, p. 4",
+       "accept": [
+        "0.8"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "0,8"
+      },
+      {
+       "type": "choice",
+       "q": "În 18MoCrNi13, ce înseamnă 13?",
+       "why": "Ultimele cifre dau conținutul ultimului element, în zecimi de procent.",
+       "src": "Curs 6, p. 4",
+       "options": [
+        "1,3% Ni",
+        "0,13% C",
+        "13% Ni"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "type",
+       "q": "Ce procent de carbon are 18MoCrNi13?",
+       "why": "Primele cifre dau carbonul în sutimi de procent.",
+       "src": "Curs 6, p. 4",
+       "accept": [
+        "0.18"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "0,18"
+      },
+      {
+       "type": "choice",
+       "q": "Ce indică 2,5 în simbolul E III-2,5?",
+       "why": "Siliciul este indicat de cifra romană III.",
+       "src": "Curs 6, p. 4",
+       "options": [
+        "Pierderile magnetice",
+        "Conținutul de siliciu",
+        "Conținutul de carbon"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "tf",
+       "q": "La OLC și la OSC carbonul se exprimă în aceeași unitate.",
+       "why": "OLC folosește sutimi, iar OSC zecimi de procent.",
+       "src": "Curs 6, p. 2, 4",
+       "answer": false
+      },
+      {
+       "type": "type",
+       "q": "Scrie simbolul unui oțel carbon pentru scule cu 1,0% carbon.",
+       "why": "1,0% înseamnă 10 zecimi.",
+       "src": "Curs 6, p. 4",
+       "accept": [
+        "OSC10",
+        "OSC 10"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fonte",
+     "title": "Fontele",
+     "icon": "🍳",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Ce este fonta",
+       "body": "Aliaj Fe-C cu **2,14-6,67% C**, plus impurități normale (Si, Mn, S, P).\nFață de oțel: e mai ieftină, se toarnă mai simplu, amortizează vibrațiile și rezistă la șoc termic și la uzură cu ungere.",
+       "src": "Curs 6, p. 5"
+      },
+      {
+       "type": "bank",
+       "q": "Fonta conține între ___ și ___ carbon.",
+       "why": "Sub 2,14% este oțel.",
+       "src": "Curs 6, p. 5",
+       "answers": [
+        "2,14%",
+        "6,67%"
+       ],
+       "extra": [
+        "0,45%",
+        "10%"
+       ]
+      },
+      {
+       "type": "multi",
+       "q": "Ce avantaje are fonta față de oțel?",
+       "why": "Are și rezistență mare la șoc termic.",
+       "src": "Curs 6, p. 5",
+       "options": [
+        "Turnare mai simplă",
+        "Amortizează vibrațiile",
+        "Este mai ieftină",
+        "Are mai puțin carbon"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "De ce s-ar face batiul unei mașini-unelte din fontă?",
+       "why": "Capacitatea de amortizare este mare.",
+       "src": "Curs 6, p. 5",
+       "options": [
+        "Amortizează vibrațiile",
+        "Nu conține impurități",
+        "Este foarte elastică"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "info",
+       "title": "Clasificarea fontelor",
+       "body": "**Brute**: nealiate (pentru turnătorie, pentru afânare) și aliate (silicioase, oglindă, silicioase oglindă).\n**Turnate în piese**: cenușii, albe, maleabile, speciale.",
+       "src": "Curs 6, p. 6"
+      },
+      {
+       "type": "match",
+       "q": "Leagă fonta de variantele ei.",
+       "why": "Toate patru sunt fonte turnate în piese.",
+       "src": "Curs 6, p. 6",
+       "pairs": [
+        [
+         "Cenușie",
+         "grafit lamelar / nodular"
+        ],
+        [
+         "Albă",
+         "obișnuită / crustă dură"
+        ],
+        [
+         "Maleabilă",
+         "neagră / perlitică / albă"
+        ],
+        [
+         "Specială",
+         "refractară / magnetică"
+        ]
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Unde se încadrează fonta cu grafit nodular?",
+       "why": "Cenușiile au grafit lamelar sau nodular.",
+       "src": "Curs 6, p. 6",
+       "options": [
+        "Fonte cenușii",
+        "Fonte albe",
+        "Fonte maleabile"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "tf",
+       "q": "Fonta oglindă este o fontă brută aliată.",
+       "why": "Alături de cele silicioase și silicioase oglindă.",
+       "src": "Curs 6, p. 6",
+       "answer": true
+      },
+      {
+       "type": "multi",
+       "q": "Care sunt fonte speciale?",
+       "why": "Cele pentru afânare sunt brute, iar cele perlitice sunt maleabile.",
+       "src": "Curs 6, p. 6",
+       "options": [
+        "Antifricțiune",
+        "Refractare",
+        "Anticorozive",
+        "Pentru afânare",
+        "Perlitice"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "type",
+       "q": "Cum se numesc Si, Mn, S și P aflate în limite mici în fontă? „... normale”",
+       "why": "Însoțesc elementele de bază Fe și C.",
+       "src": "Curs 6, p. 5",
+       "accept": [
+        "impuritati",
+        "impurități"
+       ],
+       "show": "impurități"
+      }
+     ]
+    },
+    {
+     "id": "recoacere-calire",
+     "title": "Recoacere, călire, revenire",
+     "icon": "🔥",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Ciclul termic",
+       "body": "Tratamentele termice schimbă proprietățile prin **modificări structurale**, în stare **solidă**.\nCele pentru proprietăți tehnologice se numesc **primare** sau preliminare.",
+       "src": "Curs 6, p. 7-8",
+       "img": "ciclu.png",
+       "alt": "Grafic temperatură-timp cu trei perioade: încălzire, menținere și răcire"
+      },
+      {
+       "type": "order",
+       "q": "Ordonează perioadele ciclului termic.",
+       "why": "Pe grafic: urcare, palier, coborâre.",
+       "src": "Curs 6, p. 8",
+       "items": [
+        "Încălzire",
+        "Menținere",
+        "Răcire"
+       ]
+      },
+      {
+       "type": "tf",
+       "q": "Tratamentele termice au loc în stare lichidă.",
+       "why": "Încălzirea și răcirea se fac în stare solidă.",
+       "src": "Curs 6, p. 7",
+       "answer": false
+      },
+      {
+       "type": "info",
+       "title": "Recoacerea",
+       "body": "**De omogenizare**: uniformizează compoziția chimică\n**De înmuiere**: îmbunătățește prelucrabilitatea\n**De detensionare**: elimină tensiunile interne\n**De recristalizare**: elimină **ecruisarea** (durificarea prin deformare la rece)",
+       "src": "Curs 6, p. 11"
+      },
+      {
+       "type": "match",
+       "q": "Leagă recoacerea de scop.",
+       "why": "Numele fiecăreia îi spune scopul.",
+       "src": "Curs 6, p. 11",
+       "pairs": [
+        [
+         "Omogenizare",
+         "compoziție uniformă"
+        ],
+        [
+         "Înmuiere",
+         "prelucrare mai ușoară"
+        ],
+        [
+         "Detensionare",
+         "fără tensiuni interne"
+        ],
+        [
+         "Recristalizare",
+         "fără ecruisare"
+        ]
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "O piesă sudată are tensiuni interne. Ce recoacere aplici?",
+       "why": "Se aplică pieselor turnate, sudate, forjate, călite sau așchiate.",
+       "src": "Curs 6, p. 11",
+       "options": [
+        "De detensionare",
+        "De omogenizare",
+        "De recristalizare"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "choice",
+       "q": "O sârmă a devenit dură după trefilare la rece. Ce recoacere o readuce?",
+       "why": "Durificarea prin deformare la rece este ecruisare.",
+       "src": "Curs 6, p. 11",
+       "options": [
+        "De recristalizare",
+        "De omogenizare",
+        "De detensionare"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "info",
+       "title": "Călire și revenire",
+       "body": "**Călire**: structuri **în afară de echilibru**.\n**Călire de suprafață**: strat dur la exterior, miez tenace.\n**Revenire**: crește plasticitatea și tenacitatea, scade duritatea, înlătură tensiunile.",
+       "src": "Curs 6, p. 12"
+      },
+      {
+       "type": "bank",
+       "q": "Călirea de suprafață dă un strat exterior ___ și un miez ___.",
+       "why": "Stratul rezistă la uzură, miezul la șocuri.",
+       "src": "Curs 6, p. 12",
+       "answers": [
+        "dur",
+        "tenace"
+       ],
+       "extra": [
+        "plastic",
+        "fragil"
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "O piesă călită este prea dură și tensionată. Ce tratament îi crește tenacitatea?",
+       "why": "Revenirea scade duritatea și înlătură tensiunile interne.",
+       "src": "Curs 6, p. 12",
+       "options": [
+        "Revenirea",
+        "Călirea de suprafață",
+        "Nitrurarea"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "type",
+       "q": "Cum se numește durificarea metalului prin deformare plastică la rece?",
+       "why": "Se elimină prin recoacere de recristalizare.",
+       "src": "Curs 6, p. 11",
+       "accept": [
+        "ecruisare",
+        "ecruisarea"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "termochimice",
+     "title": "Tratamente termochimice",
+     "icon": "⚗️",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Structură sau și compoziție",
+       "body": "Tratamentele **termice** și **termofizice** schimbă doar structura. Cele **termochimice** schimbă și **compoziția chimică**, prin difuzia unor elemente în stratul superficial, la temperaturi înalte.\nTermofizice: termomecanice și termomagnetice.",
+       "src": "Curs 6, p. 9"
+      },
+      {
+       "type": "choice",
+       "q": "Ce tratament schimbă și compoziția chimică?",
+       "why": "Cementarea este termochimică: îmbogățește suprafața cu carbon.",
+       "src": "Curs 6, p. 9, 13",
+       "options": [
+        "Cementarea",
+        "Călirea",
+        "Revenirea"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "bank",
+       "q": "Tratamentul termomecanic asociază tratamentul ___ cu deformarea ___.",
+       "why": "Cele două sunt reunite într-un singur proces tehnologic.",
+       "src": "Curs 6, p. 9",
+       "answers": [
+        "termic",
+        "plastică"
+       ],
+       "extra": [
+        "chimic",
+        "elastică"
+       ]
+      },
+      {
+       "type": "tf",
+       "q": "Tratamentele termochimice modifică tot volumul piesei.",
+       "why": "Elementele difuzează în stratul superficial, iar miezul rămâne tenace.",
+       "src": "Curs 6, p. 9, 12",
+       "answer": false
+      },
+      {
+       "type": "info",
+       "title": "Elementul dă numele",
+       "body": "**Duritate**: C - cementare, N - nitrurare, C+N - carbonitrurare, B - borizare\n**Frecare mai mică**: S - sulfizare, S+N - sulfonitrurare, S+N+C - sulfocianurare\n**Coroziune**: Si - silicizare, B - borizare, Cr - cromizare, Zn - zincare, sherardizare",
+       "src": "Curs 6, p. 13"
+      },
+      {
+       "type": "match",
+       "q": "Leagă elementul de tratament.",
+       "why": "Cementarea se mai numește carburare.",
+       "src": "Curs 6, p. 13",
+       "pairs": [
+        [
+         "Carbon",
+         "cementare"
+        ],
+        [
+         "Azot",
+         "nitrurare"
+        ],
+        [
+         "Zinc",
+         "sherardizare"
+        ],
+        [
+         "Crom",
+         "cromizare"
+        ]
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Vrei un coeficient de frecare mai bun. Ce tratament alegi?",
+       "why": "Cromizarea ajută la coroziune, nitrurarea la duritate.",
+       "src": "Curs 6, p. 13",
+       "options": [
+        "Sulfizare",
+        "Cromizare",
+        "Nitrurare"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "multi",
+       "q": "Ce tratamente cresc rezistența la coroziune?",
+       "why": "Cementarea durifică, iar sulfizarea îmbunătățește frecarea.",
+       "src": "Curs 6, p. 13",
+       "options": [
+        "Silicizarea",
+        "Cromizarea",
+        "Zincarea",
+        "Cementarea",
+        "Sulfizarea"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Ce element apare și la durificare, și la rezistența la coroziune?",
+       "why": "Borizarea este trecută în ambele liste.",
+       "src": "Curs 6, p. 13",
+       "options": [
+        "Bor",
+        "Crom",
+        "Azot"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "type",
+       "q": "Cum se numește îmbogățirea suprafeței cu carbon și azot?",
+       "why": "Numele le combină pe amândouă.",
+       "src": "Curs 6, p. 13",
+       "accept": [
+        "carbonitrurare",
+        "carbonitrurarea"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neferoase",
+   "title": "Cupru, aluminiu și aliaje",
+   "summary": "Alame, bronzuri, duraluminiu",
+   "notes": [
+    {
+     "title": "Clasificare",
+     "body": "Prag de densitate: 5 kg/dm³. Prag de topire: 1000 °C.\nUșor fuzibile grele: Pb, Sn, Zn, Ag. Greu fuzibile grele: Cu, Ni, Cr, Mn, W.\nUșoare: Al, Mg (ușor fuzibile), Ti, Be (greu fuzibile).",
+     "src": "Curs 7, p. 2"
+    },
+    {
+     "title": "Cupru și aluminiu",
+     "body": "Cu: 8950 kg/m³, topire 1083 °C.\nAl: 2,7 kg/dm³, topire 658 °C, conductibilitate aprox. 60% din cea a cuprului.",
+     "src": "Curs 7, p. 5, 15"
+    },
+    {
+     "title": "Alame și bronzuri",
+     "body": "Alamă = Cu + Zn (max. 47%). AmT59 = 59% **Cu**.\nBronz = Cu + Sn sau alte metale, fără Zn ca element principal. BZ14T = 14% **Sn**.",
+     "src": "Curs 7, p. 9-11"
+    },
+    {
+     "title": "Aliaje pentru rezistențe",
+     "body": "Nichelină 0,43; manganin 0,48; constantan 0,5 Ω·mm²/m.",
+     "src": "Curs 7, p. 14"
+    },
+    {
+     "title": "Aliaje de aluminiu",
+     "body": "Silumin (Al-Si), duraluminiu (Al-Cu-Mn), aldrey, almelec, alcoro.",
+     "src": "Curs 7, p. 17"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "metale-neferoase",
+     "title": "Metale neferoase",
+     "icon": "🪙",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "De ce neferoase",
+       "body": "Rezistă la coroziune, conduc bine electricitatea și căldura, unele sunt mai ușoare. Dezavantaje: unele sunt scumpe și mai greu de găsit.\n**Grele**: densitate > 5 kg/dm³. **Ușoare**: < 5.\n**Ușor fuzibile**: topire < 1000 °C. **Greu fuzibile**: > 1000 °C.",
+       "src": "Curs 7, p. 1-2"
+      },
+      {
+       "type": "match",
+       "q": "Încadrează metalul.",
+       "why": "„Greu” se referă la densitate, „fuzibil” la topire.",
+       "src": "Curs 7, p. 2",
+       "pairs": [
+        [
+         "Plumb",
+         "greu, ușor fuzibil"
+        ],
+        [
+         "Cupru",
+         "greu, greu fuzibil"
+        ],
+        [
+         "Aluminiu",
+         "ușor, ușor fuzibil"
+        ],
+        [
+         "Titan",
+         "ușor, greu fuzibil"
+        ]
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Un metal are 7,3 kg/dm³ și se topește la 232 °C. Cum este?",
+       "why": "Densitatea este peste 5, iar topirea sub 1000 °C. Este staniul.",
+       "src": "Curs 7, p. 2",
+       "options": [
+        "Greu și ușor fuzibil",
+        "Ușor și greu fuzibil",
+        "Greu și greu fuzibil"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "tf",
+       "q": "Magneziul este un metal ușor și ușor fuzibil.",
+       "why": "Este în aceeași grupă cu aluminiul.",
+       "src": "Curs 7, p. 2",
+       "answer": true
+      },
+      {
+       "type": "multi",
+       "q": "Ce avantaje au metalele neferoase?",
+       "why": "Unele au, dimpotrivă, preț ridicat.",
+       "src": "Curs 7, p. 1",
+       "options": [
+        "Rezistență la coroziune",
+        "Conductivitate ridicată",
+        "Greutate mai mică la unele",
+        "Preț mereu scăzut"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "type",
+       "q": "Ce metal este lichid la temperatura camerei?",
+       "why": "Majoritatea metalelor rămân solide.",
+       "src": "Curs 7, p. 3",
+       "accept": [
+        "mercur",
+        "mercurul"
+       ]
+      },
+      {
+       "type": "info",
+       "title": "Minereurile cuprului",
+       "body": "Calcozină (sulfură de cupru), calcopirită (ferosulfură), cuprit (oxid cupros), malachit și azurit (carbonați bazici).\nNumele vine de la insula **Cipru**: cyprium.",
+       "src": "Curs 7, p. 4"
+      },
+      {
+       "type": "match",
+       "q": "Leagă minereul de compoziție.",
+       "why": "Azuritul este tot un carbonat bazic.",
+       "src": "Curs 7, p. 4",
+       "pairs": [
+        [
+         "Calcozină",
+         "sulfură de cupru"
+        ],
+        [
+         "Calcopirită",
+         "ferosulfură de cupru"
+        ],
+        [
+         "Cuprit",
+         "oxid cupros"
+        ],
+        [
+         "Malachit",
+         "carbonat bazic"
+        ]
+       ]
+      },
+      {
+       "type": "bank",
+       "q": "Densitatea separă metalele grele de cele ușoare la ___ kg/dm³, iar topirea separă la ___ °C.",
+       "why": "Sunt cele două praguri din schemă.",
+       "src": "Curs 7, p. 2",
+       "answers": [
+        "5",
+        "1000"
+       ],
+       "extra": [
+        "10",
+        "500"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cuprul",
+     "title": "Cuprul",
+     "icon": "🟠",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Proprietățile cuprului",
+       "body": "Roșcat, densitate **8950 kg/m³**, topire **1083 °C**. Foarte bun conductor electric (după argint). Plastic, maleabil și ductil la cald și la rece.\nRezistență mecanică, recopt: 20-24 daN/mm².",
+       "src": "Curs 7, p. 4-5"
+      },
+      {
+       "type": "type",
+       "q": "La ce temperatură, în °C, se topește cuprul?",
+       "why": "De aceea este greu fuzibil. Aluminiul se topește la 658 °C.",
+       "src": "Curs 7, p. 5",
+       "accept": [
+        "1083"
+       ],
+       "numeric": true,
+       "tolerance": 1,
+       "show": "1083"
+      },
+      {
+       "type": "choice",
+       "q": "Ce metal conduce electricitatea mai bine decât cuprul?",
+       "why": "Aluminiul are doar cam 60% din conductibilitatea cuprului.",
+       "src": "Curs 7, p. 5, 15",
+       "options": [
+        "Argintul",
+        "Aluminiul",
+        "Fierul"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "info",
+       "title": "Ecruisarea schimbă cuprul",
+       "body": "Cupru tehnic **recopt**: rupere 22 daN/mm², alungire 35-40%.\nCupru tehnic **ecruisat**: rupere 42-45 daN/mm², alungire 5-6%.\nModulul de elasticitate rămâne același.",
+       "src": "Curs 7, p. 6"
+      },
+      {
+       "type": "choice",
+       "q": "Ce se întâmplă cu cuprul prin ecruisare?",
+       "why": "Devine mai rezistent și mai dur, dar mai puțin deformabil.",
+       "src": "Curs 7, p. 6",
+       "options": [
+        "Crește rezistența, scade alungirea",
+        "Scade rezistența, crește alungirea",
+        "Cresc amândouă"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "tf",
+       "q": "Modulul de elasticitate al cuprului crește mult prin ecruisare.",
+       "why": "În tabel este același pentru toate stările.",
+       "src": "Curs 7, p. 6",
+       "answer": false
+      },
+      {
+       "type": "info",
+       "title": "Mărci de cupru",
+       "body": "**CuA, CuB**: brut. **CuE**: electrolitic.\nRafinat termic: **Cu9** (99,9%, electric), **Cu7** (99,7%, general), **Cu0** (99,0%, aliaje turnate).",
+       "src": "Curs 7, p. 7"
+      },
+      {
+       "type": "match",
+       "q": "Leagă marca de utilizare.",
+       "why": "Cifra este zecimala purității: 99,9, 99,7, 99,0.",
+       "src": "Curs 7, p. 7",
+       "pairs": [
+        [
+         "Cu9",
+         "utilizări electrice"
+        ],
+        [
+         "Cu7",
+         "scopuri generale"
+        ],
+        [
+         "Cu0",
+         "aliaje turnate"
+        ]
+       ]
+      },
+      {
+       "type": "type",
+       "q": "Scrie simbolul cuprului electrolitic.",
+       "why": "E de la electrolitic.",
+       "src": "Curs 7, p. 7",
+       "accept": [
+        "CuE"
+       ]
+      },
+      {
+       "type": "multi",
+       "q": "Ce influențează conductivitatea cuprului?",
+       "why": "Contează chiar și cele mai mici impurități.",
+       "src": "Curs 7, p. 8",
+       "options": [
+        "Impuritățile",
+        "Ecruisarea",
+        "Tratamentele termice",
+        "Culoarea"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "id": "alame-bronzuri",
+     "title": "Alame și bronzuri",
+     "icon": "🔔",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Alamele: Cu + Zn",
+       "body": "Maxim **47% Zn**. **Simple**: doar Cu-Zn. **Speciale**: și Si, Al, Sn, Pb, Mn, Ni.\nPeste 80% Cu se numesc **tombac**.\n**AmT59**: alamă de turnătorie cu 59% **Cu**.",
+       "src": "Curs 7, p. 9"
+      },
+      {
+       "type": "choice",
+       "q": "Ce element deosebește alama de bronz?",
+       "why": "Cuprul este baza amândurora. Zincul este la alamă.",
+       "src": "Curs 7, p. 9-10",
+       "options": [
+        "Zincul",
+        "Staniul",
+        "Cuprul"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "type",
+       "q": "Câți % de zinc are alama simplă AmT59?",
+       "why": "Are 59% Cu, iar restul este zinc: 100 - 59 = 41.",
+       "src": "Curs 7, p. 9",
+       "accept": [
+        "41"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "41"
+      },
+      {
+       "type": "type",
+       "q": "Cum se numește alama cu peste 80% cupru?",
+       "why": "Este foarte maleabilă.",
+       "src": "Curs 7, p. 9",
+       "accept": [
+        "tombac",
+        "tombacul"
+       ]
+      },
+      {
+       "type": "info",
+       "title": "Bronzurile: Cu + Sn",
+       "body": "Bronzurile clasice au maxim **25% Sn**. Peste, devin dure și fragile.\n**BZ14T**: 14% Sn, lagăre. **BZ12T**: 12% Sn, roți melcate. **BZ10T**: 10% Sn, armături.",
+       "src": "Curs 7, p. 10-11"
+      },
+      {
+       "type": "tf",
+       "q": "Un bronz cu 30% staniu este mai bun, fiindcă are mai mult staniu.",
+       "why": "Peste 25% devine dur și fragil.",
+       "src": "Curs 7, p. 10",
+       "answer": false
+      },
+      {
+       "type": "match",
+       "q": "Leagă bronzul de utilizare.",
+       "why": "Cifra dă procentul de staniu, iar T vine de la turnătorie.",
+       "src": "Curs 7, p. 11",
+       "pairs": [
+        [
+         "BZ14T",
+         "lagăre"
+        ],
+        [
+         "BZ12T",
+         "roți melcate"
+        ],
+        [
+         "BZ10T",
+         "armături speciale"
+        ]
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Ce înseamnă 59 în AmT59 și 14 în BZ14T?",
+       "why": "Alama arată cuprul, bronzul arată staniul.",
+       "src": "Curs 7, p. 9, 11",
+       "options": [
+        "Cupru la primul, staniu la al doilea",
+        "Zinc la primul, cupru la al doilea",
+        "Cupru la amândouă"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "info",
+       "title": "Bronzuri speciale",
+       "body": "Staniul e deficitar, așa că se folosesc și:\n**Al**: uzură, conductivitate. **Pb**: antifricțiune. **Si**: coroziune. **Mn**: abur supraîncălzit. **Cd**: conductoare electrice.",
+       "src": "Curs 7, p. 12"
+      },
+      {
+       "type": "match",
+       "q": "Leagă bronzul special de utilizare.",
+       "why": "Elementul adăugat decide destinația.",
+       "src": "Curs 7, p. 12",
+       "pairs": [
+        [
+         "Cu plumb",
+         "antifricțiune"
+        ],
+        [
+         "Cu mangan",
+         "abur supraîncălzit"
+        ],
+        [
+         "Cu cadmiu",
+         "conductoare electrice"
+        ],
+        [
+         "Cu siliciu",
+         "rezistență la coroziune"
+        ]
+       ]
+      },
+      {
+       "type": "bank",
+       "q": "Bronzurile speciale există pentru că ___ este un element ___.",
+       "why": "Cele cu aluminiu sunt chiar superioare celor cu staniu.",
+       "src": "Curs 7, p. 12",
+       "answers": [
+        "staniul",
+        "deficitar"
+       ],
+       "extra": [
+        "cuprul",
+        "fragil"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aliaje-speciale-cu",
+     "title": "Alte aliaje ale cuprului",
+     "icon": "🎛️",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Cu și Ni",
+       "body": "**Mariel** (cum apare în curs): 70% Ni, 30% Cu. Stabil la oxidare, rezistent până la 400 °C. Industria chimică, instrumente medicale.\n**Alpaca**: 60% Cu, 22% Zn, 18% Ni. Argintie, rezistentă la coroziune. Mecanică fină, tacâmuri.",
+       "src": "Curs 7, p. 13"
+      },
+      {
+       "type": "choice",
+       "q": "Ce metal este în cantitatea cea mai mare în Mariel?",
+       "why": "70% Ni și doar 30% Cu.",
+       "src": "Curs 7, p. 13",
+       "options": [
+        "Nichel",
+        "Cupru",
+        "Zinc"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "bank",
+       "q": "Alpacaua conține cupru, ___ și ___.",
+       "why": "60% Cu, 22% Zn, 18% Ni.",
+       "src": "Curs 7, p. 13",
+       "answers": [
+        "zinc",
+        "nichel"
+       ],
+       "extra": [
+        "staniu",
+        "plumb"
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Din ce aliaj se fac tacâmurile argintii, conform cursului?",
+       "why": "Se mai numește argintan sau neusilber.",
+       "src": "Curs 7, p. 13",
+       "options": [
+        "Alpaca",
+        "Nichelină",
+        "Manganin"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "info",
+       "title": "Aliaje pentru rezistențe electrice",
+       "body": "**Nichelină**: 70% Cu, 30% Ni, ρ = 0,43\n**Manganin**: 74% Cu, 12% Mn, 14% Ni, ρ = 0,48\n**Constantan**: 60% Cu, 40% Ni, ρ = 0,5\n(Ω·mm²/m)",
+       "src": "Curs 7, p. 14"
+      },
+      {
+       "type": "order",
+       "q": "Ordonează crescător după rezistivitate.",
+       "why": "0,43 < 0,48 < 0,5.",
+       "src": "Curs 7, p. 14",
+       "items": [
+        "Nichelină",
+        "Manganin",
+        "Constantan"
+       ]
+      },
+      {
+       "type": "match",
+       "q": "Leagă aliajul de compoziție.",
+       "why": "Doar manganinul conține mangan.",
+       "src": "Curs 7, p. 14",
+       "pairs": [
+        [
+         "Nichelină",
+         "70% Cu, 30% Ni"
+        ],
+        [
+         "Constantan",
+         "60% Cu, 40% Ni"
+        ],
+        [
+         "Manganin",
+         "74% Cu, 12% Mn, 14% Ni"
+        ]
+       ]
+      },
+      {
+       "type": "tf",
+       "q": "Aliajele pentru rezistențe electrice trebuie să aibă rezistivitate mică.",
+       "why": "Au rezistivitate mare. Conductoarele au nevoie de una mică.",
+       "src": "Curs 7, p. 14",
+       "answer": false
+      },
+      {
+       "type": "type",
+       "q": "Un fir de constantan are 10 m și 1 mm². Câți Ω are ($R=\\rho\\,l/S$)?",
+       "why": "$R=0{,}5\\cdot10/1=5\\ \\Omega$. Rezistivitatea este din curs, formula este cea obișnuită.",
+       "src": "Curs 7, p. 14",
+       "accept": [
+        "5"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "5"
+      },
+      {
+       "type": "type",
+       "q": "Ce aliaj Cu-Ni are 60% cupru și 40% nichel?",
+       "why": "Cu 70/30 ar fi nichelina.",
+       "src": "Curs 7, p. 14",
+       "accept": [
+        "constantan",
+        "constantanul"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aluminiul",
+     "title": "Aluminiul",
+     "icon": "✈️",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Proprietățile aluminiului",
+       "body": "Argintiu-alb, **2,7 kg/dm³**, topire **658 °C**, fierbere 2060 °C, ductil. Conductibilitate electrică aprox. **60%** din cea a cuprului.\nSe acoperă cu o peliculă subțire și aderentă de **oxid**, care îl protejează.",
+       "src": "Curs 7, p. 15"
+      },
+      {
+       "type": "type",
+       "q": "Ce masă, în kg, are un bloc de aluminiu de 10 dm³?",
+       "why": "$2{,}7\\cdot10=27$ kg",
+       "src": "Curs 7, p. 15",
+       "accept": [
+        "27"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "27"
+      },
+      {
+       "type": "choice",
+       "q": "De ce rezistă aluminiul la coroziunea atmosferică?",
+       "why": "Tocmai reacția cu oxigenul creează pelicula.",
+       "src": "Curs 7, p. 15",
+       "options": [
+        "Se acoperă cu oxid protector",
+        "Nu reacționează cu oxigenul",
+        "Are densitate mică"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "bank",
+       "q": "Prin ecruisare crește ___ la tracțiune și scade ___ conductoarelor de aluminiu.",
+       "why": "Tabelul: de la 7-7,5 la 15,8-18,9 daN/mm² ca rezistență, iar alungirea scade de la 20-25%.",
+       "src": "Curs 7, p. 15-16",
+       "answers": [
+        "rezistența",
+        "alungirea"
+       ],
+       "extra": [
+        "densitatea",
+        "culoarea"
+       ]
+      },
+      {
+       "type": "tf",
+       "q": "Masa volumică a aluminiului se schimbă prin ecruisare.",
+       "why": "Rămâne 2,703 kg/dm³ în toate stările.",
+       "src": "Curs 7, p. 16",
+       "answer": false
+      },
+      {
+       "type": "info",
+       "title": "Aliajele aluminiului",
+       "body": "**Silumin** (Al-Si): turnătorie, pistoane.\n**Duraluminiu** (Al-Cu-Mn, max. 4,8% Cu): până la 50 daN/mm², placat cu Al pur contra coroziunii.\n**Aldrey, almelec, alcoro**: conductoare, 30-35 daN/mm² după ecruisare.",
+       "src": "Curs 7, p. 17"
+      },
+      {
+       "type": "match",
+       "q": "Leagă aliajul de utilizare sau compoziție.",
+       "why": "Siluminul este Al-Si, pentru turnare.",
+       "src": "Curs 7, p. 17",
+       "pairs": [
+        [
+         "Silumin",
+         "pistoane"
+        ],
+        [
+         "Duraluminiu",
+         "Al-Cu-Mn"
+        ],
+        [
+         "Aldrey",
+         "conductoare electrice"
+        ]
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Cum se protejează duraluminiul la coroziune?",
+       "why": "Aluminiul pur își formează pelicula de oxid.",
+       "src": "Curs 7, p. 17",
+       "options": [
+        "Se plachează cu Al pur",
+        "Se zinchează",
+        "Se cementează"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "multi",
+       "q": "Ce elemente se adaugă aluminiului pentru conductoare rezistente?",
+       "why": "Fierul apare la alcoro.",
+       "src": "Curs 7, p. 17",
+       "options": [
+        "Mg",
+        "Si",
+        "Fe",
+        "Pb",
+        "C"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Care aliaj pentru conductoare conține și fier?",
+       "why": "Alcoro: 0,4% Mg, 0,5% Si, 0,25% Fe.",
+       "src": "Curs 7, p. 17",
+       "options": [
+        "Alcoro",
+        "Aldrey",
+        "Almelec"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "type",
+       "q": "Cum se numește aliajul Al-Si folosit la pistoane?",
+       "why": "Este un aliaj de turnătorie.",
+       "src": "Curs 7, p. 17",
+       "accept": [
+        "silumin",
+        "siluminul"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conductoare",
+   "title": "Conductoare electrice",
+   "summary": "Cupru, bronz, aluminiu, oțel-aluminiu",
+   "notes": [
+    {
+     "title": "Cupru pentru LEA",
+     "body": "Min. 99,95% Cu, ecruisat tare. ρ max. 0,01816 Ω·mm²/m la 20 °C. Peste 200 °C rezistența scade brusc.",
+     "src": "Curs 8, p. 2-4"
+    },
+    {
+     "title": "Aluminiu pentru LEA",
+     "body": "Min. 99,5% Al. Fluaj mai mare decât al cuprului. Formează pilă galvanică cu Cu sau Fe.",
+     "src": "Curs 8, p. 7-9"
+    },
+    {
+     "title": "Oțel-aluminiu",
+     "body": "Al la exterior conduce, oțelul zincat din interior preia eforturile mecanice.",
+     "src": "Curs 8, p. 11-12"
+    },
+    {
+     "title": "Conductorul funie",
+     "body": "$$N=1+3n(n+1)$$\n1 strat: 7 fire, 2: 19, 3: 37, 4: 61.\nPas de răsucire: 11-14 diametre ale stratului.",
+     "src": "Curs 8, p. 13-14"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "conductoare-cupru",
+     "title": "Conductoare din cupru",
+     "icon": "🔌",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Cuprul pentru linii aeriene",
+       "body": "Liniile electrice aeriene (LEA) folosesc cupru **electrolitic, min. 99,95%**, ecruisat tare prin trefilare la rece sau laminare.\nRezistivitate maximă: **0,01816 Ω·mm²/m** la 20 °C.",
+       "src": "Curs 8, p. 2"
+      },
+      {
+       "type": "type",
+       "q": "Ce puritate minimă, în %, are cuprul pentru conductoarele LEA?",
+       "why": "Este cupru electrolitic.",
+       "src": "Curs 8, p. 2",
+       "accept": [
+        "99.95"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "99,95"
+      },
+      {
+       "type": "choice",
+       "q": "Prin ce procedeu se obțin sârmele de cupru pentru conductoare?",
+       "why": "Sau prin laminare. Amândouă produc ecruisare tare.",
+       "src": "Curs 8, p. 2",
+       "options": [
+        "Trefilare la rece",
+        "Turnare în forme",
+        "Cementare"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "choice",
+       "q": "De ce se preferă cuprul tare la LEA?",
+       "why": "36,3-38,3 față de 19,6-28,4 daN/mm². Densitatea este aceeași.",
+       "src": "Curs 8, p. 3",
+       "options": [
+        "Are rezistență la rupere mai mare",
+        "Are alungire mai mare",
+        "Are densitate mai mică"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "tf",
+       "q": "Cuprul moale are rezistivitate puțin mai mică decât cel tare.",
+       "why": "0,017241 față de 0,0179 Ω·mm²/m.",
+       "src": "Curs 8, p. 3",
+       "answer": true
+      },
+      {
+       "type": "info",
+       "title": "Punctul slab: temperatura",
+       "body": "Peste **200 °C** (scurtcircuit, contact imperfect) rezistența scade brusc, prin **recristalizare**. Crește **săgeata** conductorului și scade gabaritul.\nGraficul: cu cât e mai cald și trece mai mult timp, cu atât scade rezistența.",
+       "src": "Curs 8, p. 4-5",
+       "img": "sigma.png",
+       "alt": "Grafic: rezistența cuprului scade în timp, cel mai mult la 98-102 grade și cel mai puțin la 50-55 grade"
+      },
+      {
+       "type": "order",
+       "q": "Ordonează efectele unui scurtcircuit neprotejat.",
+       "why": "La final, gabaritul poate scădea sub limita admisă.",
+       "src": "Curs 8, p. 4",
+       "items": [
+        "Temperatura trece de 200 °C",
+        "Cuprul recristalizează",
+        "Rezistența la rupere scade",
+        "Săgeata conductorului crește"
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "La ce temperatură scade cel mai mult rezistența, conform graficului?",
+       "why": "După 12 luni se ajunge la aproximativ 70%.",
+       "src": "Curs 8, p. 5",
+       "options": [
+        "98-102 °C",
+        "75-80 °C",
+        "50-55 °C"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "multi",
+       "q": "Ce corodează cuprul?",
+       "why": "Conform cursului, atmosfera naturală de la malul mării nu îl corodează.",
+       "src": "Curs 8, p. 5",
+       "options": [
+        "Bioxidul de sulf",
+        "Vaporii de amoniac",
+        "Sărurile de clor",
+        "Atmosfera naturală marină"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "bank",
+       "q": "Vibrațiile eoliene obosesc conductorul mai ales în zona ___ de întindere și de ___.",
+       "why": "Vântul produce eforturi alternante.",
+       "src": "Curs 8, p. 4",
+       "answers": [
+        "clemelor",
+        "susținere"
+       ],
+       "extra": [
+        "stâlpilor",
+        "izolare"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bronz-si-aluminiu",
+     "title": "Bronz și aluminiu",
+     "icon": "🌬️",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Bronzul pentru deschideri mari",
+       "body": "La traversări mari și în zone de munte se folosesc bronzuri cu Al, Sn, Si, Cd sau Be și Mg.\nRupere până la **75 daN/mm²**, E = 13000 daN/mm², păstrând **95%** din conductibilitatea cuprului.",
+       "src": "Curs 8, p. 6"
+      },
+      {
+       "type": "choice",
+       "q": "Ce conductor alegi pentru traversarea unei văi foarte largi, fără să pierzi mult din conductibilitate?",
+       "why": "Are rezistență mare și 95% din conductibilitatea cuprului.",
+       "src": "Curs 8, p. 6",
+       "options": [
+        "Bronz",
+        "Cupru moale",
+        "Aluminiu moale"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "type",
+       "q": "Câți % din conductibilitatea cuprului păstrează bronzul pentru conductoare?",
+       "why": "Pierderea este de numai 5%.",
+       "src": "Curs 8, p. 6",
+       "accept": [
+        "95"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "95"
+      },
+      {
+       "type": "info",
+       "title": "Aluminiul pentru LEA",
+       "body": "Min. **99,5% Al**, 0,45% Fe și Si, max. 0,05% Cu și Zn.\n• Joasă tensiune: funie de aluminiu\n• Medie, înaltă, foarte înaltă: oțel-aluminiu\nFluajul este mult mai mare decât la cupru.",
+       "src": "Curs 8, p. 7-8"
+      },
+      {
+       "type": "bank",
+       "q": "La joasă tensiune se folosește funie de ___, iar la înaltă tensiune conductoare din ___.",
+       "why": "La tensiuni mari este nevoie și de rezistență mecanică.",
+       "src": "Curs 8, p. 7",
+       "answers": [
+        "aluminiu",
+        "oțel-aluminiu"
+       ],
+       "extra": [
+        "bronz",
+        "plumb"
+       ]
+      },
+      {
+       "type": "tf",
+       "q": "Fluajul aluminiului este mai mic decât al cuprului.",
+       "why": "Este mult mai mare.",
+       "src": "Curs 8, p. 8",
+       "answer": false
+      },
+      {
+       "type": "type",
+       "q": "Aluminiul tare are 18 daN/mm² la rupere și 12 daN/mm² la fluaj. Ce fracție din prima este a doua? (2 zecimale)",
+       "why": "$12/18\\approx0{,}67$",
+       "src": "Curs 8, p. 8",
+       "accept": [
+        "0.67"
+       ],
+       "numeric": true,
+       "tolerance": 0.01,
+       "show": "0,67"
+      },
+      {
+       "type": "info",
+       "title": "Coroziunea aluminiului",
+       "body": "Două cauze: **pila galvanică**, la contactul cu Cu sau Fe, și **atmosfera viciată** (CO₂, NH₃, SO₂).\nEfect: scade rezistența mecanică și crește cea electrică. Lângă mare sau fabrici chimice se folosesc conductoare din aliaje de cupru.",
+       "src": "Curs 8, p. 9"
+      },
+      {
+       "type": "choice",
+       "q": "De ce se corodează aluminiul la contactul cu cuprul?",
+       "why": "Aluminiul are un potențial electrochimic scăzut.",
+       "src": "Curs 8, p. 9",
+       "options": [
+        "Formează o pilă galvanică",
+        "Are temperatură de topire mică",
+        "Are densitate mică"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "multi",
+       "q": "Ce efecte are coroziunea asupra conductorului?",
+       "why": "Cele două efecte reduc împreună fiabilitatea instalației.",
+       "src": "Curs 8, p. 9",
+       "options": [
+        "Scade rezistența mecanică",
+        "Crește rezistența electrică",
+        "Scade fiabilitatea",
+        "Crește conductibilitatea"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Construiești o LEA lângă o fabrică chimică. Ce conductor recomandă cursul?",
+       "why": "Aluminiul se corodează în atmosferă viciată.",
+       "src": "Curs 8, p. 9",
+       "options": [
+        "Aliaj de cupru",
+        "Aluminiu",
+        "Oțel-aluminiu"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": "otel-aluminiu",
+     "title": "Oțel-aluminiu",
+     "icon": "🗼",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Unifilar sau multifilar",
+       "body": "**Unifilar**: un singur fir conductor (circular, sector, tubular).\n**Multifilar**: mai multe fire reunite într-un conductor unic.",
+       "src": "Curs 8, p. 10"
+      },
+      {
+       "type": "tf",
+       "q": "Un conductor unifilar poate avea secțiune tubulară.",
+       "why": "Contează să fie un singur fir, nu forma secțiunii.",
+       "src": "Curs 8, p. 10",
+       "answer": true
+      },
+      {
+       "type": "choice",
+       "q": "Cum se numește conductorul format din mai multe fire reunite?",
+       "why": "Masiv este un alt nume pentru unifilar.",
+       "src": "Curs 8, p. 10",
+       "options": [
+        "Multifilar",
+        "Unifilar",
+        "Masiv"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "info",
+       "title": "Conductorul OL-Al",
+       "body": "La **exterior**: aluminiu, cu calități electrice bune.\nÎn **interior**: inimă de oțel zincat (Ol-Zn), care preia eforturile mecanice.\nSe folosește la medie, înaltă și foarte înaltă tensiune.",
+       "src": "Curs 8, p. 11-12"
+      },
+      {
+       "type": "match",
+       "q": "Leagă partea de rol.",
+       "why": "Conductorul bimetalic împarte sarcinile între materiale.",
+       "src": "Curs 8, p. 11",
+       "pairs": [
+        [
+         "Aluminiul exterior",
+         "conduce curentul"
+        ],
+        [
+         "Inima de oțel",
+         "preia eforturile"
+        ],
+        [
+         "Stratul de zinc",
+         "acoperă oțelul"
+        ]
+       ]
+      },
+      {
+       "type": "choice",
+       "q": "Unde se află oțelul într-un conductor oțel-aluminiu?",
+       "why": "Straturile de aluminiu sunt înfășurate peste inima de oțel.",
+       "src": "Curs 8, p. 11-12",
+       "options": [
+        "În interior",
+        "La exterior",
+        "Alternativ, în fiecare strat"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "multi",
+       "q": "Când se folosesc conductoare numai din oțel zincat?",
+       "why": "Oțelul conduce slab, dar este rezistent mecanic.",
+       "src": "Curs 8, p. 11",
+       "options": [
+        "Puteri transportate mici",
+        "Deschideri foarte mari",
+        "Fir de gardă",
+        "Puteri transportate mari"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "bank",
+       "q": "Straturile de aluminiu sunt ___ și strânse bine, ca să nu permită ___.",
+       "why": "Pot fi unul sau mai multe straturi.",
+       "src": "Curs 8, p. 12",
+       "answers": [
+        "concentrice",
+        "deplasări"
+       ],
+       "extra": [
+        "paralele",
+        "răcirea"
+       ]
+      },
+      {
+       "type": "tf",
+       "q": "Inima de oțel poate fi monofilară sau multifilară.",
+       "why": "Ambele variante sunt folosite.",
+       "src": "Curs 8, p. 12",
+       "answer": true
+      },
+      {
+       "type": "type",
+       "q": "Ce conductor din oțel zincat se montează pe LEA în scop de protecție? „Fir de ...”",
+       "why": "Nu transportă puterea liniei.",
+       "src": "Curs 8, p. 1, 11",
+       "accept": [
+        "garda",
+        "gardă"
+       ],
+       "show": "gardă"
+      }
+     ]
+    },
+    {
+     "id": "conductorul-funie",
+     "title": "Conductorul funie",
+     "icon": "🪢",
+     "exercises": [
+      {
+       "type": "info",
+       "title": "Construcția funiei",
+       "body": "Fire cu **același diametru**, în straturi **concentrice** în jurul unui fir central. Fiecare strat se înfășoară în **sens invers** față de cel anterior, iar ultimul spre **dreapta**.",
+       "src": "Curs 8, p. 12-13",
+       "img": "funie.png",
+       "alt": "Secțiuni de conductor funie: a cu 7 fire, b cu 19 fire, c cu 37 de fire"
+      },
+      {
+       "type": "tf",
+       "q": "Toate straturile unei funii se înfășoară în același sens.",
+       "why": "Sensul alternează de la un strat la altul.",
+       "src": "Curs 8, p. 12",
+       "answer": false
+      },
+      {
+       "type": "choice",
+       "q": "În ce sens se înfășoară stratul exterior?",
+       "why": "În sensul de înaintare a burghiului.",
+       "src": "Curs 8, p. 13",
+       "options": [
+        "Spre dreapta",
+        "Spre stânga",
+        "Oricum"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "info",
+       "title": "Pasul de răsucire",
+       "body": "Distanța dintre două puncte consecutive în care un fir intersectează o dreaptă **paralelă cu axa**. Este de **11-14 ori** diametrul stratului.\nInfluențează rezistența la rupere, flexibilitatea și stabilitatea formei.",
+       "src": "Curs 8, p. 13"
+      },
+      {
+       "type": "choice",
+       "q": "Un strat are diametrul de 10 mm. Ce pas de răsucire este potrivit?",
+       "why": "Pasul corect este între 110 și 140 mm.",
+       "src": "Curs 8, p. 13",
+       "options": [
+        "125 mm",
+        "50 mm",
+        "200 mm"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "multi",
+       "q": "Ce influențează pasul de răsucire?",
+       "why": "Forma contează la încovoiere și la înfășurare.",
+       "src": "Curs 8, p. 13",
+       "options": [
+        "Rezistența la rupere",
+        "Flexibilitatea",
+        "Stabilitatea formei",
+        "Puritatea metalului"
+       ],
+       "answers": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "type": "info",
+       "title": "Numărul de fire",
+       "body": "Pentru $n$ straturi:\n$$N=1+3n(n+1)$$\nUn strat: 7 fire (16-35 mm²). Două: 19 (50-120 mm²). Trei: 37 (150-240 mm²). Patru: 61 (240-300 mm²).",
+       "src": "Curs 8, p. 14"
+      },
+      {
+       "type": "type",
+       "q": "Câte fire are o funie cu 2 straturi?",
+       "why": "$1+3\\cdot2\\cdot3=19$",
+       "src": "Curs 8, p. 14",
+       "accept": [
+        "19"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "19"
+      },
+      {
+       "type": "choice",
+       "q": "Câte fire are un conductor de aluminiu de 70 mm²?",
+       "why": "Secțiunile 50-120 mm² au 2 straturi, deci 19 fire.",
+       "src": "Curs 8, p. 14",
+       "options": [
+        "19",
+        "7",
+        "37"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "match",
+       "q": "Leagă numărul de straturi de cel de fire.",
+       "why": "Fiecare strat are cu 6 fire mai mult decât cel dinainte.",
+       "src": "Curs 8, p. 14",
+       "pairs": [
+        [
+         "1 strat",
+         "7 fire"
+        ],
+        [
+         "2 straturi",
+         "19 fire"
+        ],
+        [
+         "3 straturi",
+         "37 fire"
+        ],
+        [
+         "4 straturi",
+         "61 fire"
+        ]
+       ]
+      },
+      {
+       "type": "type",
+       "q": "Câte fire ar avea o funie cu 5 straturi?",
+       "why": "$1+3\\cdot5\\cdot6=91$",
+       "src": "Curs 8, p. 14",
+       "accept": [
+        "91"
+       ],
+       "numeric": true,
+       "tolerance": 1e-06,
+       "show": "91"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "title": "StudyTrail",
+ "author": "IulianXD",
+ "courses": [
+  {
+   "id": "tehnologia-materialelor",
+   "title": "Tehnologia materialelor",
+   "subtitle": "Metode și procedee tehnologice, cursurile 1-8",
+   "icon": "⚙️"
+  }
+ ]
+}
